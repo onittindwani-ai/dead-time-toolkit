@@ -1,0 +1,6 @@
+pattern,role
+@customer.example.test,customer
+@other-customer.example.test,customer
+sales.desk@team.example.test,sales
+estimating@team.example.test,estimator
+manager@team.example.test,manager

@@ -1,0 +1,30 @@
+{
+  "datasets": [
+    {
+      "file": "inquiries.csv",
+      "jobs": 64,
+      "name": "inquiries",
+      "rows": 531,
+      "title": "Customer inquiries",
+      "tz_offset": "-05:00"
+    },
+    {
+      "file": "invoices.csv",
+      "jobs": 52,
+      "name": "invoices",
+      "rows": 343,
+      "title": "Invoice approvals",
+      "tz_offset": "+01:00"
+    },
+    {
+      "file": "tickets.csv",
+      "jobs": 56,
+      "name": "tickets",
+      "rows": 337,
+      "title": "Support tickets",
+      "tz_offset": "+05:30"
+    }
+  ],
+  "seed": 20261202,
+  "total_jobs": 172
+}

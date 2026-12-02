@@ -1,0 +1,86 @@
+{
+  "rules": [
+    {
+      "name": "legal and compliance steps",
+      "class": "needed",
+      "needs_human": true,
+      "match": {"to_step_contains": ["legal", "contract", "counsel", "compliance", "security"]},
+      "why": "A law, a contract or a security duty can require a person to decide. Never automate the decision."
+    },
+    {
+      "name": "legal and compliance roles",
+      "class": "needed",
+      "needs_human": true,
+      "match": {"to_role": ["legal", "counsel", "compliance", "security"]},
+      "why": "Same reason: the next person is a legal or security owner."
+    },
+    {
+      "name": "legal wording in the reason",
+      "class": "needed",
+      "needs_human": true,
+      "match": {"wait_reason_contains": ["legal", "counsel", "contract", "compliance"]},
+      "why": "The reason given points to a legal or compliance check."
+    },
+    {
+      "name": "approver roles",
+      "class": "needed",
+      "needs_human": true,
+      "match": {"to_role": ["manager", "budget_owner", "finance_lead"]},
+      "why": "These roles approve work. EDIT THIS LIST to the roles that approve in your business."
+    },
+    {
+      "name": "approval and sign off steps",
+      "class": "needed",
+      "needs_human": true,
+      "match": {"to_step_contains": ["approv", "signoff", "sign_off", "authoriz", "authoris"]},
+      "why": "A named approval step needs a person's yes."
+    },
+    {
+      "name": "approval wording in the reason",
+      "class": "needed",
+      "needs_human": true,
+      "match": {"wait_reason_contains": ["approv", "sign off", "signoff"]},
+      "why": "The reason given says the job is waiting for an approval. If this is wrong, people wrote the wrong reason."
+    },
+    {
+      "name": "waiting for someone outside the team",
+      "class": "needed",
+      "needs_human": false,
+      "match": {"to_role": ["customer", "vendor", "supplier", "client", "external"]},
+      "suggested_help": ["chase"],
+      "why": "You cannot speed up someone else. You can only remind them, politely, and a person should choose when."
+    },
+    {
+      "name": "outside party wording in the reason",
+      "class": "needed",
+      "needs_human": false,
+      "match": {"wait_reason_contains": ["customer", "vendor", "supplier", "client", "other side"]},
+      "suggested_help": ["chase"],
+      "why": "The reason given says the job is waiting on someone outside the team."
+    },
+    {
+      "name": "stuck in a queue",
+      "class": "avoidable",
+      "needs_human": false,
+      "match": {"wait_reason_contains": ["queue", "nobody picked", "picked it up", "no one", "not assigned", "inbox", "someone to start"]},
+      "suggested_help": ["routing"],
+      "why": "Work sat because no one owned the next step. A routing rule fixes this."
+    },
+    {
+      "name": "details missing in the handoff",
+      "class": "avoidable",
+      "needs_human": false,
+      "match": {"wait_reason_contains": ["missing", "details", "information", "handoff", "had to ask"]},
+      "suggested_help": ["handoff_brief"],
+      "why": "The next person did not get what they needed. A handoff brief fixes this."
+    },
+    {
+      "name": "no update, someone had to chase",
+      "class": "avoidable",
+      "needs_human": false,
+      "match": {"wait_reason_contains": ["no update", "chase", "nobody told"]},
+      "suggested_help": ["chase"],
+      "why": "The job waited because nobody said it was ready. A chaser draft or an automatic reminder to a person fixes this."
+    }
+  ]
+}

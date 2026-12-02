@@ -1,0 +1,338 @@
+job_id,role,step,started,finished,wait_reason
+TKT-1166,SUPPORT_AGENT,triage,2026-05-06T03:40:00Z,2026-05-06T03:48:00Z,no one was assigned yet
+TKT-1116,customer,received,2026-02-14T08:39:00+05:30,2026-02-14T08:39:00+05:30,
+TKT-1061,customer,customer_check,2026-04-07T13:15:00Z,2026-04-07T13:15:00Z,
+TKT-1143,customer,received,2026-05-19 10:00,2026-05-19 10:00,
+TKT-1145,customer,customer_check,2026-02-11T02:38:00,2026-02-11T02:38:00,customer has not answered
+TKT-1003,SUPPORT_AGENT,resolve,2026-02-19T09:52:00+05:30,2026-02-19T09:59:00+05:30,
+TKT-1044,support_agent,triage,2026-02-17T12:43:00+05:30,2026-02-17T12:47:00+05:30,
+TKT-1151,support_agent,triage,2026-02-26T13:47:00,2026-02-26T13:55:00,sat in the shared inbox
+TKT-1099,customer,received,2026-05-07T12:58:00+05:30,2026-05-07T12:58:00+05:30,
+TKT-1036,support_agent,triage,2026-03-10 13:53,2026-03-10 14:02,
+TKT-1156,support_agent ,triage,2026-02-26T03:30:00Z,2026-02-26T03:33:00Z,in the queue
+TKT-1070,support_agent,resolve,2026-05-27 15:54,2026-05-27 16:08,no one was assigned yet
+TKT-1082,support agent,triage,2026-04-23T09:02:00Z,2026-04-23T09:08:00Z,sat in the shared inbox
+TKT-1044,support_agent,investigate,2026-02-17T08:08:00Z,2026-02-17T08:33:00Z,had to ask for the details again
+TKT-1061,support_agent,triage,2026-04-07T09:14:00,2026-04-07T09:22:00,
+TKT-1070,customer,received,2026-05-26 14:49,2026-05-26 14:49,
+TKT-1052,support_agent,investigate,2026-04-16T13:23:00,2026-04-16T13:36:00,no one was assigned yet
+TKT-1009,support_agent,triage,2026-04-07T12:04:00+05:30,2026-04-07T12:11:00+05:30,sat in the shared inbox
+TKT-1016,support_agent,investigate,2026-05-22 10:02,2026-05-22 10:16,
+TKT-1035,engineer,fix,2026-05-14 15:16,2026-05-14 16:38,
+TKT-1159,support_agent,resolve,2026-05-04T16:09:00+05:30,2026-05-04T16:22:00+05:30,
+TKT-1052,SUPPORT_AGENT,resolve,2026-04-17T09:17:00+05:30,2026-04-17T09:28:00+05:30,no update was sent
+TKT-1147,tier2,escalate_t2,2026-02-04 12:28,2026-02-04 13:04,Waiting for someone to chase
+TKT-1014,tier2 ,escalate_t2,2026-05-27T11:38:00+05:30,2026-05-27T12:39:00+05:30,had to chase for an answer
+TKT-1122,support_agent,investigate,2026-04-15 11:20,2026-04-15 12:07,
+TKT-1058,engineer,fix,2026-02-13 09:41,2026-02-13 11:06,
+TKT-1036,customer,received,2026-03-10T13:13:00,2026-03-10T13:13:00,
+TKT-1009,customer,customer_check,2026-04-09 10:32,2026-04-09 10:32,Waiting on the other side
+TKT-1127,support_agent,triage,2026-05-05T11:00:00,2026-05-05T11:05:00,no one was assigned yet
+TKT-1122,support_agent,triage,2026-04-14 11:40,2026-04-14 11:47,waiting for someone to start
+TKT-1122,tier2,escalate_t2,2026-04-14T10:10:00Z,2026-04-14T10:42:00Z,no update was sent
+TKT-1147,customer,customer_check,2026-02-05 00:59,2026-02-05 00:59,awaiting vendor confirmation
+TKT-1025,support_agent,resolve,2026-03-02T09:40:00+05:30,2026-03-02T09:46:00+05:30,no update was sent
+TKT-1014,customer,customer_check,2026-05-28 16:01,2026-05-28 16:01,
+TKT-1107,support_agent,triage,2026-03-19T11:08:00Z,2026-03-19T11:10:00Z,waiting for someone to start
+TKT-1049,tier2,escalate_t2,2026-03-02T12:34:00,2026-03-02T13:16:00,
+TKT-1075,support_agent,resolve,2026-05-29T04:52:00Z,2026-05-29T05:00:00Z,
+TKT-1049,support_agent ,resolve,2026-03-06 14:38,2026-03-06 14:50,nobody picked it up
+TKT-1003,customer,received,2026-02-17T08:51:00+05:30,2026-02-17T08:51:00+05:30,
+TKT-1127,customer,received,2026-05-05T10:18:00+05:30,2026-05-05T10:18:00+05:30,
+TKT-1085,customer,customer_check,2026-02-17 20:46,2026-02-17 20:46,
+TKT-1092,support_agent,investigate,2026-03-09T04:42:00Z,2026-03-09T05:27:00Z,sat in the shared inbox
+TKT-1092,customer,received,2026-03-08 11:59,2026-03-08 11:59,
+TKT-1156,customer,customer_check,2026-03-02 19:58,2026-03-02 19:58,waiting for customer reply
+TKT-1099,tier2,escalate_t2,2026-05-08T12:07:00,2026-05-08T13:21:00,had to chase for an answer
+TKT-1151,customer,customer_check,2026-02-27T21:18:00,2026-02-27T21:18:00,
+TKT-1123,support_agent,resolve,2026-02-03 15:09,2026-02-03 15:12,nobody picked it up
+TKT-1075,customer,customer_check,2026-05-28T17:26:00+05:30,2026-05-28T17:26:00+05:30,awaiting vendor confirmaton
+TKT-1067,support_agent,resolve,2026-03-26T11:32:00+05:30,2026-03-26T11:44:00+05:30,sat in the shared inbox
+TKT-1135,customer,customer_check,2026-04-14 15:35,2026-04-14 15:35,awaiting vendor confirmation
+TKT-1170,support_agent,investigate,2026-05-20T08:40:00Z,2026-05-20T09:37:00Z,no one was assigned yet
+TKT-1117,customer,customer_check,2026-03-10T19:19:00,2026-03-10T19:19:00,waiting on the other side
+TKT-1070,customer,customer_check,2026-05-27 15:42,2026-05-27 15:42,asked them for details
+TKT-1107,engineer,fix,2026-03-20T12:24:00+05:30,2026-03-20T12:28:00+05:30,
+TKT-1075,customer,received,2026-05-27 08:48,2026-05-27 08:48,
+TKT-1162,customer,received,2026-03-24T13:50:00+05:30,2026-03-24T13:50:00+05:30,
+TKT-1089,support_agent,investigate,,2026-02-25T15:52:00,had to ask for the details aain
+TKT-1003,support_agent,resolve,2026-02-19 14:38,2026-02-19 14:41,
+TKT-1028,customer,received,2026-05-28 14:48,2026-05-28 14:48,
+TKT-1155,support_agent,triage,2026-03-25T06:23:00Z,2026-03-25T06:27:00Z,nobody picked it up
+TKT-1056,support_agent,resolve,2026-05-04 16:35,2026-05-04 16:42,
+TKT-1070,support_agent,investigate,2026-05-27T10:00:00,2026-05-27T10:15:00,Had to ask for the details again
+TKT-1045,support_agent,resolve,2026-02-12T12:28:00+05:30,2026-02-12T12:32:00+05:30,"NO UPDATE, HAD TO ASK"
+TKT-1016,support_agent,triage,2026-05-22 09:15,2026-05-22 09:21,
+TKT-1138,customer,customer_check,2026-04-11 00:17,2026-04-11 00:17,asked them for details
+TKT-1036,customer,customer_check,2026-03-11 18:59,2026-03-11 18:59,waiting on the other side
+TKT-1072,customer,received,2026-04-15 09:15,2026-04-15 09:15,
+TKT-1079,engineer ,fix,2026-05-05T12:49:00+05:30,2026-05-05T13:55:00+05:30,person is away this week
+TKT-1134,support_agent,resolve,2026-03-24T12:02:00+05:30,2026-03-24T12:10:00+05:30,nobody picked it up
+TKT-1079,support_agent,triage,2026-05-04T09:24:00+05:30,2026-05-04T09:27:00+05:30,
+TKT-1117,support_agent,investigate,2026-03-10 13:19,2026-03-10 13:47,
+TKT-1082,tier2,escalate_t2,2026-04-24T09:55:00+05:30,2026-04-24T10:43:00+05:30,waiting for someone to start
+TKT-1063,customer,received,2026-05-16 07:59,2026-05-16 07:59,
+TKT-1014,support_agent ,triage,2026-05-26T09:26:00,2026-05-26T09:36:00,nobody picked it up
+TKT-1109,engineer,fix,2026-03-16 13:53,2026-03-16 14:54,Needs a call on priority
+TKT-1056,customer,received,2026-05-03 09:04,2026-05-03 09:04,
+TKT-1096,support_agent,resolve,2026-04-28T15:36:00,2026-04-28T15:41:00,
+TKT-1036,customer,customer_check,2026-03-11 18:59,2026-03-11 18:59,waiting on the other side
+TKT-1008,support_agent,investigate,2026-04-16 13:51,2026-04-16 14:43,in the queue
+TKT-1028,engineer,fix,2026-05-29T12:09:00+05:30,2026-05-29T14:10:00+05:30,risk review before we go on
+TKT-1085,tier2,escalate_t2,2026-02-17 11:43,2026-02-17 12:06,needs a call on priority
+TKT-1138,tier2 ,escalate_t2,2026-04-08 10:25,2026-04-08 10:57,risk review before we go on
+TKT-1052,tier2,escalate_t2,2026-04-15T15:59:00,2026-04-15T16:52:00,in the queue
+TKT-1016,customer,customer_check,2026-05-22T15:15:00+05:30,2026-05-22T15:15:00+05:30,Waiting on the other side
+TKT-1031,customer,customer_check,2026-03-13 16:13,2026-03-13 16:13,waiting for customer reply
+TKT-1127,support_agent,investigate,2026-05-05T11:15:00,2026-05-05T12:00:00,
+TKT-1155,support_agent,resolve,2026-03-26T13:06:00+05:30,2026-03-26T13:15:00+05:30,no update was sent
+TKT-1089,customer,customer_check,2026-02-26 04:29,2026-02-26 04:29,asked them for details
+TKT-1058,support_agent,triage,2026-02-12T11:46:00,2026-02-12T11:52:00,no one was assigned yet
+TKT-1145,customer,received,2026-02-09 17:48,2026-02-09 17:48,
+TKT-1031,support_agent,investigate,2026-03-12T11:10:00+05:30,2026-03-12T11:39:00+05:30,Nobody picked it up
+TKT-1170,support_agent,triage,2026-05-20 13:25,2026-05-20 13:27,
+TKT-1035,support_agent,resolve,2026-05-20T09:14:00,2026-05-20T09:21:00,nobody picked it up
+TKT-1041,support_agent,triage,2026-04-20 09:10,2026-04-20 09:16,sat in the shared inbox
+TKT-1082,support_agent,resolve,2026-04-24T12:53:00,2026-04-24T13:00:00,"noupdate, had to ask"
+TKT-1025,support_agent,investigate,2026-02-23T04:22:00Z,2026-02-23T04:48:00Z,
+TKT-1107,customer,received,2026-03-19 16:24,2026-03-19 16:24,
+TKT-1052,customer,received,2026-04-15 10:14,2026-04-15 10:14,
+TKT-1067,customer,received,2026-03-24T10:23:00+05:30,2026-03-24T10:23:00+05:30,
+TKT-1075,support_agent,resolve,2026-05-29T04:52:00Z,2026-05-29T05:00:00Z,
+TKT-1159,support_agent,investigate,2026-05-04T11:26:00+05:30,2026-05-04T11:55:00+05:30,missing info from the earlier step
+TKT-1014,support_agent,investigate,2026-05-26T10:55:00,,had to ask for the details again
+TKT-1079,support_agent,resolve,2026-05-13 10:56,2026-05-13 11:03,
+TKT-1134,customer,received,2026-03-24T08:17:00,2026-03-24T08:17:00,
+TKT-1082,support_agent,investigate,2026-04-24T09:00:00+05:30,2026-04-24T09:44:00+05:30,
+TKT-1155,customer,received,2026-03-24 16:39,2026-03-24 16:39,
+TKT-1067,engineer,fix,2026-03-25T09:00:00,2026-03-25T09:47:00,
+TKT-1036,support_agent,resolve,2026-03-12T11:58:00,2026-03-12T12:02:00,had to chase for an answer
+TKT-1170,customer,received,2026-05-20 11:53,2026-05-20 11:53,
+TKT-1028,support_agent,resolve,2026-06-01T11:50:00+05:30,2026-06-01T11:58:00+05:30,no update was sent
+TKT-1102,support_agent,resolve,2026-02-24 09:52,2026-02-24 09:55,waiting for someone to chase
+TKT-1009,support_agent,resolve,2026-04-09T10:42:00+05:30,2026-04-09T10:49:00+05:30,no one was assigned yet
+TKT-1159,customer,received,2026-05-03T12:20:00,2026-05-03T12:20:00,
+TKT-1138,support_agent,triage,2026-04-07T12:28:00,2026-04-07T12:37:00,
+TKT-1041,customer,customer_check,2026-04-20T17:23:00,2026-04-20T17:23:00,asked them for details
+TKT-1041,tier2,escalate_t2,2026-04-20T08:14:00Z,2026-04-20T08:45:00Z,waiting for a priority decison
+TKT-1025,customer,customer_check,2026-02-28 03:42,2026-02-28 03:42,
+TKT-1067,support_agent,triage,2026-03-24 10:38,2026-03-24 10:42,nobody picked it up
+TKT-1156,customer,customer_check,2026-03-02 19:58,2026-03-02 19:58,waiting for customer reply
+TKT-1092,support_agent,resolve,2026-03-09 11:19,2026-03-09 11:27,
+TKT-1044,support_agent,resolve,2026-02-17T10:54:00Z,2026-02-17T10:57:00Z,in the queue
+TKT-1031,support_agent,triage,2026-03-12T04:15:00Z,2026-03-12T04:20:00Z,no one was assigned yet
+TKT-1079,support_agent,investigate,2026-05-04 09:54,2026-05-04 10:41,
+TKT-1061,security,security_review,2026-04-07 15:00,2026-04-07 15:36,waiting for legal
+TKT-1075,engineer,fix,2026-05-28T03:30:00Z,2026-05-28 04:49,waiting for a priority decision
+TKT-1008,customer,received,2026-04-16 12:05,2026-04-16 12:05,
+TKT-1170,support_agent,resolve,2026-05-22 09:23,2026-05-22 09:28,no update was sent
+TKT-1003,support_agent,investigate,2026-02-19T11:05:00,2026-02-19T11:46:00,had to ask for the details again
+TKT-1009,tier2,escalate_t2,2026-04-08 10:24,2026-04-08 11:07,sat in the shared inbox
+TKT-1094,support_agent,triage,2026-02-09T09:10:00,2026-02-09T09:15:00,nobody picked it up
+TKT-1058,customer,received,2026-02-12T05:35:00Z,2026-02-12T05:35:00Z,
+TKT-1063,support_agent,resolve,2026-05-21 11:28,2026-05-21 11:40,nobody picked it up
+TKT-1166,customer,received,2026-05-05T17:09:00,2026-05-05T17:09:00,
+TKT-1067,support_agent,investigate,2026-03-24 11:42,2026-03-24 12:39,
+TKT-1162,support_agent,investigate,2026-03-25 09:42,2026-03-25 10:13,in the queue
+TKT-1135,customer,received,2026-04-14T02:03:00Z,2026-04-14T02:03:00Z,
+TKT-1049,support_agent,triage,2026-03-02 10:02,2026-03-02 10:07,
+TKT-1122,tier2,escalate_t2,2026-04-15T12:37:00,2026-04-15T13:25:00,waiting for someone to start
+TKT-1107,support_agent,resolve,2026-03-20 12:53,2026-03-20 13:05,waiting for someone to start
+TKT-1166,tier2,escalate_t2,2026-05-06 12:51,2026-05-06 13:32,nobody picked it up
+TKT-1022,support_agent,resolve,2026-04-07T15:00:00,2026-04-07T15:08:00,
+TKT-1044,customer,received,2026-02-17T12:21:00,2026-02-17T12:21:00,
+TKT-1122,support_agent,investigate,2026-04-14 12:34,2026-04-14 13:26,had to ask for the details again
+TKT-1130,customer,customer_check,2026-02-12T12:36:00Z,2026-02-12T12:36:00Z,ASKED THEM FOR DETAILS
+TKT-1085,support_agent ,investigate,2026-02-17T10:10:00+05:30,2026-02-17T10:35:00+05:30,waiting for someone to start
+TKT-1085,support_agent,resolve,2026-02-18 14:06,2026-02-18 14:15,"no update, had to ask"
+TKT-1156,support_agent,investigate,2026-02-26T11:46:00,2026-02-26T12:27:00,sat in the shared inbox
+TKT-1003,customer,customer_check,2026-02-18T20:31:00,2026-02-18T20:31:00,
+TKT-1085,support_agent,triage,2026-02-17T09:10:00+05:30,2026-02-17T09:16:00+05:30,in the queue
+TKT-1031,support_agent,resolve,2026-03-16 11:38,2026-03-16 11:53,
+TKT-1072,support_agent,investigate,2026-04-15T11:06:00+05:30,2026-04-15T11:22:00+05:30,missing info from the earlier step
+TKT-1089,customer,received,2026-02-25T06:19:00Z,2026-02-25T06:19:00Z,
+TKT-1170,engineer,fix,2026-05-21 09:00,2026-05-21 10:30,risk review before we go on
+TKT-1035,tier2,escalate_t2,2026-05-13 09:00,2026-05-13 10:06,
+TKT-1052,customer,customer_check,2026-04-16T12:17:00,2026-04-16T12:17:00,waiting on the other side
+TKT-1085,customer,received,2026-02-16T11:01:00,2026-02-16T11:01:00,
+TKT-1135,support_agent,triage,2026-04-14 09:54,2026-04-14 09:59,in the queue
+TKT-1008,engineer,fix,2026-04-27T10:24:00+05:30,2026-04-27T10:30:00+05:30,owner is on holiday
+TKT-1067,customer,customer_check,2026-03-25T19:17:00+05:30,2026-03-25T19:17:00+05:30,
+TKT-1036,tier2,escalate_t2,2026-03-11 12:41,2026-03-11 13:53,needs a call on priority
+TKT-1096,support_agent,triage,2026-04-28 10:33,2026-04-28 10:39,
+TKT-1035,support_agent,investigate,2026-05-11T16:03:00,2026-05-11T16:24:00,information was not in the handoff
+TKT-1008,tier2,escalate_t2,2026-04-23 13:10,2026-04-23 13:46,
+TKT-1052,support_agent,triage,2026-04-15 12:01,2026-04-15 12:09,no one was assigned yet
+TKT-1008,tier2,escalate_t2,2026-04-16 15:11,2026-04-16 15:47,in the queue
+TKT-1123,CUSTOMER,received,2026-02-03 10:30,2026-02-03 10:30,
+TKT-1020,support_agent,resolve,2026-03-12T12:27:00,2026-03-12T12:34:00,nobody told us it was ready
+TKT-1143,support_agent,investigate,2026-05-19T05:38:00Z,2026-05-19T05:40:00Z,nobody picked it up
+TKT-1138,security,security_review,2026-04-10T08:39:00Z,2026-04-10T08:56:00Z,waiting for legal
+TKT-1109,engineer,fix,2026-03-16 13:53,2026-03-16 14:54,Needs a call on priority
+TKT-1070,support_agent,triage,2026-05-26 15:17,2026-05-26 15:21,in the queue
+TKT-1058,support_agent,resolve,2026-02-13T11:34:00+05:30,2026-02-13T11:41:00+05:30,
+TKT-1056,customer,customer_check,2026-05-04 16:16,2026-05-04 16:16,waiting on the other side
+TKT-1099,support_agent,investigate,2026-05-07T14:57:00+05:30,2026-05-07T15:56:00+05:30,waiting for someone to start
+TKT-1003,tier2,escalate_t2,2026-02-17 13:15,2026-02-17 13:54,risk review before we go on
+TKT-1003,support_agent,investigate,2026-02-17T11:35:00+05:30,2026-02-17T12:18:00+05:30,sat in the shared inbox
+TKT-1031,customer,received,2026-03-11T16:31:00,2026-03-11T16:31:00,
+TKT-1145,customer,customer_check,2026-02-11T02:38:00,2026-02-11T02:38:00,customer has not answered
+TKT-1003,support_agent,triage,2026-02-17 10:49,2026-02-17 10:56,
+TKT-1094,engineer,fix,2026-02-11T08:26:00Z,2026-02-11T09:39:00Z,
+TKT-1145,support_agent,investigate,2026-02-10T11:03:00,2026-02-10T11:21:00,information was not in the handoff
+TKT-1052,customer,customer_check,2026-04-16T12:17:00,2026-04-16T12:17:00,waiting on the other side
+TKT-1151,support_agent,investigate,2026-03-02T13:11:00,2026-03-02T13:25:00,waiting on approval
+TKT-1079,customer,received,2026-05-03T11:54:00Z,2026-05-03T11:54:00Z,
+TKT-1044,tier2,escalate_t2,2026-02-17T14:52:00,2026-02-17T15:24:00,waiting for someone to start
+TKT-1116,support_agent,resolve,2026-02-19T10:13:00,2026-02-19T10:25:00,SAT IN THE SHARED INBOX
+TKT-1022,customer,received,2026-04-06T10:10:00+05:30,2026-04-06T10:10:00+05:30,
+TKT-1130,security,security_review,2026-02-12T07:06:00Z,2026-02-12T07:41:00Z,
+TKT-1075,support_agent,triage,2026-05-27 09:52,2026-05-27 09:59,no one was assigned yet
+TKT-1014,customer,received,2026-05-25T14:12:00+05:30,2026-05-25T14:12:00+05:30,
+TKT-1022,support_agent,triage,2026-04-07T09:14:00,2026-04-07T09:18:00,nobody picked it up
+TKT-1063,security,security_review,2026-05-20 10:41,2026-05-20 11:12,contractcheck by counsel
+TKT-1028,support_agent ,investigate,2026-05-28T15:47:00,2026-05-28T16:11:00,
+TKT-1123,support_agent,triage,2026-02-03 11:10,2026-02-03 11:12,
+TKT-1116,support_agent,investigate,2026-02-17T10:43:00+05:30,2026-02-17T11:19:00+05:30,in the queue
+TKT-1045,customer,customer_check,2026-02-11T22:06:00+05:30,2026-02-11T22:06:00+05:30,awaiting vendor confirmation
+TKT-1041,support_agent,resolve,2026-04-21T10:55:00+05:30,2026-04-21 05:03,Waiting for someone to chase
+TKT-1116,support_agent,triage,2026-02-17 09:18,2026-02-17 09:21,
+TKT-1094,tier2,escalate_t2,,2026-02-11 12:55,nees a call on priority
+TKT-1089,support_agent,triage,2026-02-25T13:07:00+05:30,2026-02-25T13:14:00+05:30,
+TKT-1109,support_agent,triage,2026-03-16T04:45:00Z,,
+TKT-1135,support_agent,resolve,2026-04-15 15:09,2026-04-15 15:14,
+TKT-1009,engineer,fix,2026-04-08T12:50:00+05:30,2026-04-08T15:11:00+05:30,Needs a call on priority
+TKT-1134,support_agent,triage,2026-03-24T09:20:00,2026-03-24T09:28:00,in the queue
+TKT-1143,support_agent,resolve,2026-05-19 12:25,2026-05-19 12:33,
+TKT-1151,support_agent,investigate,2026-02-27T03:30:00Z,2026-02-27T04:10:00Z,needed details were not passed along
+TKT-1056,support_agent,investigate,2026-05-04 10:56,2026-05-04 11:38,information was not in the handoff
+TKT-1170,customer ,customer_check,2026-05-21 16:04,2026-05-21 16:04,waiting on the other side
+TKT-1123,support_agent,investigate,2026-02-03 11:49,2026-02-03 12:20,sat in the shared inbox
+TKT-1159,customer,received,2026-05-03T12:20:00,2026-05-03T12:20:00,
+TKT-1045,customer,received,2026-02-08 18:16,2026-02-08 18:16,
+TKT-1035,security,security_review,2026-05-19 09:00,2026-05-19 09:40,contrat check by counsel
+TKT-1109,support_agent,resolve,2026-03-16 15:18,2026-03-16 15:24,nobody picked it up
+TKT-1122,support_agent,resolve,2026-04-15 15:03,2026-04-15 15:07,no one was assigned yet
+TKT-1138,customer,received,2026-04-06T18:29:00+05:30,2026-04-06T18:29:00+05:30,
+TKT-1025,customer,received,2026-02-22T08:36:00Z,2026-02-22T08:36:00Z,
+TKT-1109,support_agent,investigate,2026-03-16 12:40,2026-03-16 13:13,
+TKT-1135,engineer,fix,2026-04-14T07:15:00Z,2026-04-14T07:17:00Z,needs a call on priority
+TKT-1063,support_agent,triage,2026-05-18T09:10:00,2026-05-18T09:17:00,no one was assigned yet
+TKT-1045,support_agent,triage,2026-02-09 10:35,2026-02-09 10:40,waiting for someone to start
+TKT-1020,customer,received,2026-03-08 17:03,2026-03-08 17:03,
+TKT-1016,support_agent,resolve,2026-05-22T16:16:00,2026-05-22T16:18:00,nobody picked it up
+TKT-1138,support_agent,investigate,2026-04-07 13:46,2026-04-07 14:39,
+TKT-1036,customer,received,2026-03-10T13:13:00,2026-03-10T13:13:00,
+TKT-1166,support_agent,investigate,2026-05-06 11:11,2026-05-06 11:57,missing dtails
+TKT-1130,support_agent,investigate,2026-02-03 09:41,2026-02-03 10:05,Information was not in the handoff
+TKT-1041,support_agent,triage,2026-04-20 09:10,2026-04-20 09:16,sat in the shared inbox
+TKT-1113,tier2,escalate_t2,2026-03-19T09:23:00,2026-03-19T09:44:00,nobody told u it was ready
+TKT-1102,customer,customer_check,2026-02-23 19:02,2026-02-23 19:02,
+TKT-1008,support_agent,resolve,2026-04-27 11:04,2026-04-27 11:11,in the queue
+TKT-1058,support_agent,investigate,2026-02-12T13:09:00,2026-02-12T14:02:00,had to ask for the details again
+TKT-1009,support_agent,investigate,2026-04-07 14:43,2026-04-07 15:36,Needed details were not passed along
+TKT-1116,customer,customer_check,2026-02-18T18:23:00,2026-02-18T18:23:00,
+TKT-1156,customer,received,2026-02-25 16:27,2026-02-25 16:27,
+TKT-1151,customer,received,2026-02-26 12:27,2026-02-26 12:27,
+TKT-1113,support_agent,triage,2026-03-18T12:19:00+05:30,2026-03-18T12:25:00+05:30,
+TKT-1166,CUSTOMER,customer_check,2026-05-06T23:25:00Z,2026-05-06T23:25:00Z,customer has not answered
+TKT-1022,support_agent,investigate,2026-04-07 13:51,2026-04-07 14:42,missig info from the earlier step
+TKT-1155,support_agent,investigate,2026-03-25 12:07,2026-03-25 13:09,
+TKT-1063,customer,customer_check,2026-05-20 23:36,2026-05-20 23:36,customer has not answered
+TKT-1102,support_agent,triage,2026-02-23 13:32,2026-02-23 13:39,waiting on approval
+TKT-1138,support_agent,resolve,2026-04-14T04:25:00Z,2026-04-14T04:33:00Z,no update was sent
+TKT-1052,support_agent,resolve,2026-04-16T13:04:00,2026-04-16T13:13:00,sat in the shared inbox
+TKT-1143,support_agent,triage,2026-05-19T05:17:00Z,2026-05-19T05:23:00Z,no one was assigned yet
+TKT-1008,engineer,fix,2026-04-21T13:21:00,2026-04-21T14:17:00,owner is on holiday
+TKT-1156,support_agent,resolve,2026-03-03T09:26:00,2026-03-03T09:37:00,in the queue
+TKT-1147,customer,received,2026-02-03 13:12,2026-02-03 13:12,
+TKT-1096,customer,received,2026-04-27T17:09:00+05:30,2026-04-27T17:09:00+05:30,
+TKT-1156,tier2,escalate_t2,2026-03-02 09:40,2026-03-02 10:04,
+TKT-1135,support_agent,investigate,2026-04-14 10:50,2026-04-14 11:27,in the queue
+TKT-1155,customer,customer_check,2026-03-25T18:20:00,2026-03-25T18:20:00,customer has not answered
+TKT-1063,support_agent,investigate,2026-05-18T10:33:00+05:30,2026-05-18T10:51:00+05:30,in the queue
+TKT-1151,support_agent,resolve,2026-03-03 09:49,2026-03-03 10:04,no update was sent
+TKT-1052,SUPPORT_AGENT,investigate,2026-04-15T15:01:00,2026-04-15T15:47:00,needed details were not passed along
+TKT-1117,support_agent,triage,2026-03-10 12:20,2026-03-10 12:25,
+TKT-1113,support_agent,resolve,2026-03-20T03:46:00Z,2026-03-20T03:53:00Z,nobody picked it up
+TKT-1113,customer,customer_check,2026-03-19T21:23:00+05:30,2026-03-19T21:23:00+05:30,
+TKT-1014,support_agent,resolve,2026-05-28 16:27,2026-05-28 16:41,in the queue
+TKT-1117,support_agent,resolve,,2026-03-12T05:38:00Z,NO UPDATE WAS SENT
+TKT-1041,support_agent,investigate,2026-04-20T10:07:00,2026-04-20T10:38:00,missig details
+TKT-1089,support_agent,resolve,2026-02-26T09:25:00,2026-02-26T09:32:00,
+TKT-1147,customer,received,2026-02-03 13:12,2026-02-03 13:12,
+TKT-1056,support_agent,triage,2026-05-04T09:35:00,2026-05-04T09:41:00,nobody picked it up
+TKT-1122,customer,received,2026-04-14T05:50:00Z,2026-04-14T05:50:00Z,
+TKT-1020,customer,customer_check,2026-03-12 06:21,2026-03-12 06:21,awaiting vendor confirmation
+TKT-1072,SUPPORT_AGENT,triage,2026-04-15T10:13:00+05:30,2026-04-15T10:24:00+05:30,no one was assigned yet
+TKT-1008,support_agent,triage,2026-04-16T12:19:00,2026-04-16T12:23:00,no one was assigned yet
+TKT-1127,customer,customer_check,2026-05-05 22:14,2026-05-05 22:14,waitingon the other side
+TKT-1075,support_agent,investigate,2026-05-27T10:42:00+05:30,2026-05-27T10:52:00+05:30,sat in the shared inbox
+TKT-1045,tier2,escalate_t2,2026-02-11T05:36:00Z,2026-02-11T06:06:00Z,"no update, had to ask"
+TKT-1130,support_agent,triage,2026-02-02 13:56,2026-02-02 14:05,
+TKT-1079,security,security_review,2026-05-13T09:27:00+05:30,2026-05-13T09:58:00+05:30,
+TKT-1020,support_agent,triage,2026-03-09 10:41,2026-03-09 10:47,in the queue
+TKT-1130,engineer,fix,2026-02-04T05:29:00Z,2026-02-04T06:18:00Z,OUT OF OFFICE
+TKT-1134,support_agent,investigate,2026-03-24 11:20,2026-03-24 11:45,MISSING INFO FROM THE EARLIER STEP
+TKT-1041,customer,received,2026-04-19T11:27:00Z,2026-04-19T11:27:00Z,
+TKT-1099,support_agent,triage,2026-05-07 14:25,2026-05-07 14:29,waiting for someone to start
+TKT-1147,support_agent,investigate,2026-02-03 14:55,2026-02-03 15:31,missing details
+TKT-1025,security,security_review,2026-02-27 10:54,2026-02-27 11:21,
+TKT-1082,customer,received,2026-04-23T13:58:00,2026-04-23T13:58:00,
+TKT-1130,TIER2,escalate_t2,2026-02-03 10:19,2026-02-03 11:02,sat in the shared inbox
+TKT-1145,support_agent,resolve,2026-02-11T13:04:00,2026-02-11T13:14:00,waiting for omeone to chase
+TKT-1151,tier2,escalate_t2,2026-02-27T08:33:00Z,,
+TKT-1020,support_agent,investigate,2026-03-10 14:15,2026-03-10 14:59,
+TKT-1102,customer ,received,2026-02-23T12:18:00+05:30,2026-02-23T12:18:00+05:30,
+TKT-1096,support_agent,investigate,2026-04-28 12:03,2026-04-28 07:12,needed details were not passed along
+TKT-1094,customer,customer_check,2026-02-12 09:24,2026-02-12 09:24,
+TKT-1049,support_agent,investigate,2026-03-02 10:41,,no one was assigned yet
+TKT-1094,support_agent,resolve,2026-02-13T11:31:00+05:30,2026-02-13T11:37:00+05:30,"no update, had to ask"
+TKT-1025,support_agent,triage,2026-02-23T09:18:00+05:30,2026-02-23T09:25:00+05:30,WAITING FOR SOMEONE TO START
+TKT-1061,support_agent,resolve,2026-04-08T09:51:00,2026-04-08T09:58:00,
+TKT-1009,customer,received,2026-04-04T09:25:00,2026-04-04T09:25:00,
+TKT-1147,support_agent,triage,2026-02-03 13:29,2026-02-03 13:32,
+TKT-1016,tier2,escalate_t2,2026-05-22T05:35:00Z,2026-05-22T06:15:00Z,in the queue
+TKT-1107,support_agent,investigate,2026-03-20 11:21,2026-03-20 12:04,missing info from the earlier step
+TKT-1109,customer,received,2026-03-14 12:54,2026-03-14 12:54,
+TKT-1130,customer,received,2026-02-02T13:28:00,2026-02-02T13:28:00,
+TKT-1061,support_agent,investigate,2026-04-07 10:12,2026-04-07 10:21,had to ask for the details again
+TKT-1014,engineer,fix,2026-05-28 12:26,2026-05-28 13:45,
+TKT-1035,customer,customer_check,2026-05-20T03:05:00+05:30,2026-05-20T03:05:00+05:30,awaiting vendor confirmation
+TKT-1035,support_agent,triage,2026-05-08T05:55:00Z,2026-05-08T06:01:00Z,in the queue
+TKT-1166,support_agent,resolve,2026-05-07 10:00,2026-05-07 10:09,sat in the shared inbox
+TKT-1085,customer,customer_check,2026-02-17 20:46,2026-02-17 20:46,
+TKT-1138,engineer,fix,2026-04-08T11:44:00,2026-04-08T14:03:00,risk review before we go on
+TKT-1045,support_agent,investigate,2026-02-09T05:55:00Z,2026-02-09T06:47:00Z,
+TKT-1072,support_agent,resolve,2026-04-15T11:48:00,2026-04-15T11:56:00,sat in the shared inbox
+TKT-1113,customer,received,2026-03-18 10:46,2026-03-18 10:46,
+TKT-1127,support_agent,resolve,2026-05-06 09:49,2026-05-06 09:57,nobody picked it up
+TKT-1162,support_agent,resolve,2026-03-25 10:23,2026-03-25 10:31,
+TKT-1049,engineer,fix,2026-03-06 12:16,2026-03-06 14:03,
+TKT-1035,customer,received,2026-05-07T17:37:00,2026-05-07T17:37:00,
+TKT-1094,customer,received,2026-02-07T08:37:00+05:30,2026-02-07T08:37:00+05:30,
+TKT-1151,support_agent,resolve,2026-03-02 12:47,2026-03-02 12:53,
+TKT-1099,support_agent,resolve,2026-05-11 10:50,2026-05-11 10:54,
+TKT-1147,support_agent,resolve,2026-02-05T11:26:00,2026-02-05T11:32:00,had to chase for an answer
+TKT-1049,customer,received,2026-02-27T17:03:00,2026-02-27T17:03:00,
+TKT-1094,support_agent,investigate,2026-02-09 14:31,2026-02-09 14:54,
+TKT-1031,tier2,escalate_t2,2026-03-13 10:51,2026-03-13 11:23,"No update, had to ask"
+TKT-1061,customer,received,2026-04-06 10:17,2026-04-06 10:17,
+TKT-1117,customer,received,2026-03-10 10:57,2026-03-10 10:57,
+TKT-1102,support_agent,investigate,2026-02-23 14:05,2026-02-23 14:31,Waiting for someone to start
+TKT-1159,support_agent,triage,2026-05-04T03:41:00Z,2026-05-04T03:45:00Z,
+TKT-1016,customer,received,2026-05-22 07:32,2026-05-22 07:32,
+TKT-1170,tier2,escalate_t2,2026-05-20 15:56,2026-05-20 16:25,
+TKT-1123,tier2,escalate_t2,2026-02-03T13:30:00,2026-02-03T14:15:00,
+TKT-1075,engineer,fix,2026-05-28T03:30:00Z,2026-05-28 04:49,waiting for a priority decision
+TKT-1130,support_agent,resolve,2026-02-13T03:56:00Z,2026-02-13T04:03:00Z,no one was assigned yet
+TKT-1162,support_agent,triage,2026-03-24 14:56,2026-03-24 15:04,sat in the shared inbox
+TKT-1008,tier2,escalate_t2,2026-04-23 13:10,2026-04-23 13:46,
+TKT-1113,support_agent,investigate,2026-03-18 15:26,2026-03-18 16:13,missing details
+TKT-1036,support_agent,investigate,2026-03-10 15:48,2026-03-10 16:02,missing ifo from the earlier step
+TKT-1102,support_agent,investigate,2026-02-23 14:05,2026-02-23 14:31,Waiting for someone to start
+TKT-1020,TIER2,escalate_t2,2026-03-11 09:17,2026-03-11 09:57,waiting for a priority decision
+TKT-1092,support_agent,triage,2026-03-09T09:56:00,2026-03-09T10:01:00,sa in the shared inbox
+TKT-1028,customer,customer_check,2026-05-30T10:28:00+05:30,2026-05-30T10:28:00+05:30,
+TKT-1028,support_agent,triage,2026-05-28T15:00:00+05:30,2026-05-28T15:05:00+05:30,no one was assigned yet
+TKT-1145,support_agent,triage,2026-02-10T09:10:00+05:30,2026-02-10T09:15:00+05:30,in the queue

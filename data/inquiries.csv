@@ -1,0 +1,532 @@
+job_id,role,step,started,finished,wait_reason
+INQ-1096,customer,customer_reply,2026-03-11T19:46:00Z,2026-03-11T19:46:00Z,awaiting vendor confirmation
+INQ-1094,estimator,estimate,2026-03-03 09:58,2026-03-03 11:19,nobody picked it up
+INQ-1074,intake,triage,2026-03-02T10:00:00,2026-03-02T10:12:00,
+INQ-1039,manager,manager_approval,2026-04-30T09:18:00-05:00,2026-04-30T09:27:00-05:00,waiting for manager approval
+INQ-1094,intake,triage,2026-03-03T14:00:00Z,2026-03-03T14:06:00Z,nobody picked it up
+INQ-1004,sales,send_quote,2026-06-03T10:06:00-05:00,2026-06-03T10:20:00-05:00,Had to chase for an answer
+INQ-1051,sales,send_quote,2026-04-29 16:01,2026-04-29 16:14,waiting for someone to start
+INQ-1104,sales,qualify,2026-05-26T15:12:00,2026-05-26T15:38:00,
+INQ-1004,estimator,estimate,2026-06-01 12:28,2026-06-01 13:15,
+INQ-1190,estimator,estimate,2026-05-07T20:36:00Z,2026-05-07T21:08:00Z,Out of office
+INQ-1110,intake,received,2026-03-11 09:47,2026-03-11 09:47,
+INQ-1110,estimator,estimate,2026-03-12T09:42:00-05:00,2026-03-12T09:55:00-05:00,
+INQ-1080,manager,manager_approval,2026-02-03 09:22,2026-02-03 09:32,Approver has not looked yet
+INQ-1074,intake,received,2026-03-01 14:23,2026-03-01 14:23,
+INQ-1049,estimator,estimate,2026-02-12 09:22,2026-02-12 10:26,sat in the shared inbox
+INQ-1061,sales,follow_up,2026-05-22 10:06,2026-05-22 10:17,
+INQ-1030,sales,send_quote,2026-03-19 09:16,2026-03-19 09:24,sat in the shared inbox
+INQ-1104,manager,manager_approval,2026-06-01T09:04:00-05:00,2026-06-01T09:17:00-05:00,away on leave
+INQ-1162,sales,send_quote,2026-03-20 11:12,2026-03-20 11:20,in the queue
+INQ-1020,sales,follow_up,2026-02-26 12:58,2026-02-26 13:05,
+INQ-1124,intake,received,2026-05-28T14:58:00-05:00,2026-05-28T14:58:00-05:00,
+INQ-1187,sales,follow_up,2026-02-26 14:11,2026-02-26 14:15,"no update, had to ask"
+INQ-1043,estimator,estimate,2026-02-02 11:54,2026-02-02 13:19,
+INQ-1144,intake,triage,2026-04-27T15:29:00Z,2026-04-27T15:40:00Z,sat in the shared inbox
+INQ-1116,manager,manager_approval,2026-05-21 14:07,2026-05-21 14:18,
+INQ-1043,customer,customer_reply,2026-02-04 04:10,2026-02-04 04:10,waiting for customer reply
+INQ-1171,sales,send_quote,2026-02-09T21:08:00Z,2026-02-09T21:19:00Z,
+INQ-1030,manager,manager_approval,2026-03-18T19:40:00Z,2026-03-18T19:55:00Z,
+INQ-1069,estimator,estimate,2026-02-05 10:03,2026-02-05 10:44,waiting for someone to start
+INQ-1043,sales,qualify,2026-02-02T10:02:00,2026-02-02T10:16:00,nobody picked it up
+INQ-1110,customer,site_details,2026-03-11 16:55,2026-03-11 16:55,customer has not answered
+INQ-1156,intake,triage,2026-05-19T11:12:00-05:00,2026-05-19T11:17:00-05:00,sat in the shared inbox
+INQ-1056,manager,manager_approval,2026-03-23 15:14,2026-03-23 15:20,in the approval queue
+INQ-1090,sales,qualify,2026-04-01T21:30:00Z,2026-04-01T21:48:00Z,MISSING DETAILS
+INQ-1160,intake,received,2026-05-22T19:15:00Z,2026-05-22T19:15:00Z,
+INQ-1028,customer,customer_reply,2026-03-26T17:55:00-05:00,2026-03-26T17:55:00-05:00,waiting on the other side
+INQ-1010,intake,received,2026-05-02T11:16:00,2026-05-02T11:16:00,
+INQ-1155,customer,site_details,2026-02-14T19:08:00-05:00,2026-02-14T19:08:00-05:00,asked them for details
+INQ-1096,intake,received,2026-03-07T09:34:00-05:00,2026-03-07T09:34:00-05:00,
+INQ-1025,sales,qualify,2026-02-26 11:56,2026-02-26 12:13,
+INQ-1004,sales,qualify,2026-05-26T16:30:00-05:00,2026-05-26T16:49:00-05:00,
+INQ-1179,estimator,estimate,2026-05-07 10:06,,owner is on holiday
+INQ-1147,manager,manager_approval,2026-04-24T13:33:00,2026-04-24T13:48:00,awaiting approval
+INQ-1020,intake,received,2026-02-16T15:14:00-05:00,2026-02-16T15:14:00-05:00,
+INQ-1134,intake,received,2026-05-08T18:35:00Z,2026-05-08T18:35:00Z,
+INQ-1137,intake ,received,2026-02-23T09:39:00,2026-02-23T09:39:00,
+INQ-1061,manager,manager_approval,2026-05-18T20:59:00Z,2026-05-18T21:07:00Z,
+INQ-1110,intake,triage,2026-03-11 10:37,2026-03-11 10:41,NOBODY PICKED IT UP
+INQ-1067,intake,triage,2026-03-30 09:12,2026-03-30 09:21,
+INQ-1061,intake,received,2026-05-15T14:41:00-05:00,2026-05-15T14:41:00-05:00,
+INQ-1036,intake,triage,2026-05-04 09:34,2026-05-04 09:45,no one was assigned yet
+INQ-1112,sales,send_quote,2026-05-04T16:23:00,2026-05-04T16:27:00,
+INQ-1156,estimator,estimate,2026-05-19T14:00:00-05:00,2026-05-19T14:45:00-05:00,needed details were not passed along
+INQ-1088,sales,follow_up,2026-04-14T15:05:00,2026-04-14T15:15:00,
+INQ-1013,customer,customer_reply,2026-06-04T14:21:00Z,2026-06-04T14:21:00Z,awaiting vendor confirmation
+INQ-1088,intake,triage,2026-04-09T09:39:00-05:00,2026-04-09T09:43:00-05:00,nobody picked it up
+INQ-1140,intake,received,2026-03-15 14:30,2026-03-15 14:30,
+INQ-1075,intake,triage,2026-05-18T13:17:00,2026-05-18T13:22:00,waiting on approval
+INQ-1004,customer,customer_reply,2026-06-03T21:48:00-05:00,2026-06-03T21:48:00-05:00,
+INQ-1083,customer,customer_reply,2026-05-23T04:16:00Z,2026-05-23T04:16:00Z,waiting for customer reply
+INQ-1033,intake,received,2026-03-15 10:05,2026-03-15 10:05,
+INQ-1190,SALES,follow_up,2026-05-11T14:31:00-05:00,2026-05-11T14:48:00-05:00,nobody told us it was ready
+INQ-1144,manager,manager_approval,2026-04-30 12:00,2026-04-30 12:11,
+INQ-1015,estimator,estimate,2026-06-02 09:05,2026-06-02 10:18,away on leave
+INQ-1025,estimator,estimate,2026-02-26T14:06:00,2026-02-26T15:06:00,waiting for someone to start
+INQ-1130,sales,qualify,2026-04-07 15:05,2026-04-07 15:27,missing details
+INQ-1090,customer,customer_reply,2026-04-07 22:20,2026-04-07 22:20,AWAITING VENDOR CONFIRMATION
+INQ-1134,customer,customer_reply,2026-05-14 12:18,2026-05-14 12:18,waitin for customer reply
+INQ-1069,sales,qualify,2026-02-04T12:16:00-05:00,2026-02-04T12:36:00-05:00,
+INQ-1088,estimator,estimate,2026-04-10T10:07:00-05:00,2026-04-10T11:09:00-05:00,needed details were not passed along
+INQ-1143,intake,triage,2026-02-05T09:54:00-05:00,2026-02-05T10:02:00-05:00,sat in the shared inbox
+INQ-1144,intake,triage,2026-04-27T15:29:00Z,2026-04-27T15:40:00Z,sat in the shared inbox
+INQ-1025,intake,received,2026-02-25 16:32,2026-02-25 16:32,
+INQ-1075,sales,qualify,2026-05-18T13:42:00,2026-05-18T13:52:00,
+INQ-1166,sales,send_quote,2026-03-02T21:37:00Z,2026-03-02T21:53:00Z,nobody picked it up
+INQ-1080,intake,received,2026-02-02 08:17,2026-02-02 08:17,
+INQ-1162,intake,received,2026-03-19T11:31:00,2026-03-19T11:31:00,
+INQ-1112,customer,customer_reply,2026-05-05T01:42:00-05:00,2026-05-05T01:42:00-05:00,waiting for customer reply
+INQ-1116,intake,triage,2026-05-19T12:32:00,2026-05-19T12:35:00,waiting for someone to start
+INQ-1028,sales,send_quote,2026-03-26T13:11:00,,nobody told us it was ready
+INQ-1096,intake,triage,2026-03-09 09:18,2026-03-09 09:28,sat in the shared inbox
+INQ-1194,customer,customer_reply,2026-05-18 17:15,2026-05-18 17:15,awaiting vendor confirmation
+INQ-1086,sales,qualify,2026-03-23 10:40,2026-03-23 11:04,sat in the shared inbox
+INQ-1046,intake,received,2026-04-18 09:23,2026-04-18 09:23,
+INQ-1184,sales,qualify,2026-03-16T13:02:00,2026-03-16T13:26:00,information was not in the handoff
+INQ-1083,intake,received,2026-05-21 10:55,2026-05-21 10:55,
+INQ-1168,sales,qualify,2026-04-17T15:47:00,2026-04-17T16:10:00,missing details
+INQ-1134,sales,qualify,2026-05-11 10:13,2026-05-11 10:32,had to ask for the details again
+INQ-1127,sales ,qualify,2026-03-02 10:56,2026-03-02 11:22,
+INQ-1086,customer,customer_reply,2026-03-27T04:21:00-05:00,2026-03-27T04:21:00-05:00,customer has not answered
+INQ-1080,intake,triage,2026-02-02 10:02,2026-02-02 10:07,
+INQ-1004,intake,triage,2026-05-26T15:28:00,2026-05-26T15:32:00,in the queue
+INQ-1130,estimator,estimate,2026-04-08T10:16:00-05:00,2026-04-08T11:20:00-05:00,nobody picked it up
+INQ-1025,customer,customer_reply,2026-03-02T16:12:00-05:00,2026-03-02T16:12:00-05:00,customer has not answered
+INQ-1080,legal,legal_review,2026-02-09 11:44,2026-02-09 12:14,
+INQ-1134,sales,send_quote,2026-05-13 09:24,2026-05-13 09:30,nobody picked it up
+INQ-1171,sales,follow_up,2026-02-12T11:09:00,2026-02-12T11:19:00,no update was sent
+INQ-1124,manager,manager_approval,2026-05-29 14:47,2026-05-29 15:02,waiting for manager approval
+INQ-1101,customer,site_details,2026-05-14 00:28,2026-05-14 00:28,waiting on the other side
+INQ-1110,sales,qualify,2026-03-11 11:54,2026-03-11 12:14,sat in the shared inbox
+INQ-1140,sales,qualify,2026-03-16 11:30,2026-03-16 11:47,waiting for someone to start
+INQ-1096,sales,send_quote,2026-03-11T16:03:00Z,2026-03-11T16:11:00Z,
+INQ-1140,sales,follow_up,2026-03-23T16:26:00,2026-03-23T16:37:00,
+INQ-1179,intake,received,2026-05-05T21:53:00Z,2026-05-05T21:53:00Z,
+INQ-1069,customer,site_details,2026-02-04 15:02,2026-02-04 15:02,waiting on the other side
+INQ-1147,estimator,estimate,2026-04-20T13:04:00-05:00,2026-04-20T13:38:00-05:00,
+INQ-1020,manager,manager_approval,2026-02-24 15:38,2026-02-24 15:49,in the approval queue
+INQ-1056,estimator,estimate,2026-03-23 10:07,2026-03-23 10:44,in the queue
+INQ-1160,sales,send_quote,2026-05-26T13:41:00,2026-05-26T13:51:00,no one was assigned yet
+INQ-1067,customer,customer_reply,2026-04-02 06:17,2026-04-02 06:17,asked them for deails
+INQ-1056,intake,triage,2026-03-20T15:26:00-05:00,2026-03-20T15:35:00-05:00,waiting for someone to start
+INQ-1090,estimator,estimate,2026-04-02 10:27,2026-04-02 11:30,HAD TO ASK FOR THE DETAILS AGAIN
+INQ-1028,sales,qualify,2026-03-25 11:49,,
+INQ-1190,sales,qualify,2026-04-30T09:30:00,2026-04-30T09:46:00,
+INQ-1061,sales,qualify,2026-05-18T10:08:00,2026-05-18T10:40:00,
+INQ-1013,manager,manager_approval,2026-06-03 11:55,2026-06-03 12:09,
+INQ-1143,sales,send_quote,2026-02-10 11:35,2026-02-10 11:46,nobody told us it was ready
+INQ-1187,estimator,estimate,2026-02-17T17:03:00Z,2026-02-17T18:06:00Z,waiting for somone to start
+INQ-1187,intake ,received,2026-02-15 15:02,2026-02-15 15:02,
+INQ-1015,sales,send_quote,2026-06-03 10:46,2026-06-03 11:00,sat in the shared inbox
+INQ-1010,manager,manager_approval,2026-05-05 13:58,2026-05-05 14:07,needs sign off
+INQ-1176,customer,customer_reply,2026-05-08 11:11,2026-05-08 11:11,waiting on the other side
+INQ-1143,estimator,estimate,2026-02-05T11:57:00-05:00,2026-02-05T13:21:00-05:00,
+INQ-1143,manager,manager_approval,2026-02-09 12:26,2026-02-09 12:35,approver has not looked yet
+INQ-1046,estimator,estimate,2026-04-20T12:45:00-05:00,2026-04-20T13:46:00-05:00,
+INQ-1020,sales,send_quote,2026-02-25T19:13:00Z,2026-02-25T19:29:00Z,nobody told us i was ready
+INQ-1117,manager,manager_approval,2026-03-16T14:59:00-05:00,2026-03-16T15:17:00-05:00,in the approva queue
+INQ-1147,sales,follow_up,2026-04-27 11:55,2026-04-27 12:08,"no update, had to ask"
+INQ-1006,intake,triage,2026-03-25 11:56,2026-03-25 12:02,nobody picked it up
+INQ-1176,sales,qualify,2026-05-06T20:36:00Z,2026-05-06T20:48:00Z,
+INQ-1006,sales,send_quote,2026-04-01T09:02:00-05:00,2026-04-01T09:08:00-05:00,nobody told us it was ready
+INQ-1049,intake,received,2026-02-10 18:23,2026-02-10 18:23,
+INQ-1033,sales,send_quote,2026-03-26T12:23:00,2026-03-26T12:34:00,
+INQ-1059,sales,qualify,2026-03-03 14:26,2026-03-03 14:52,
+INQ-1171,customer,customer_reply,2026-02-11T01:57:00,2026-02-11T01:57:00,asked them for details
+INQ-1117,sales,send_quote,2026-03-18 11:45,2026-03-18 12:01,
+INQ-1061,customer,customer_reply,2026-05-20T20:44:00,2026-05-20T20:44:00,
+INQ-1033,legal,legal_review,2026-03-26T12:01:00-05:00,2026-03-26T12:13:00-05:00,
+INQ-1194,sales,send_quote,2026-05-18 13:29,2026-05-18 13:41,no update was sent
+INQ-1121,sales,send_quote,2026-05-08T19:05:00Z,2026-05-08T19:16:00Z,
+INQ-1051,manager,manager_approval,2026-04-29 14:35,2026-04-29 14:39,awaiting approval
+INQ-1075,customer,site_details,2026-05-19T04:01:00-05:00,2026-05-19T04:01:00-05:00,
+INQ-1015,intake,triage,2026-05-29T14:16:00,2026-05-29T14:26:00,
+INQ-1104,sales,qualify,2026-05-26T15:12:00,2026-05-26T15:38:00,
+INQ-1028,manager,manager_approval,2026-03-26T10:00:00-05:00,2026-03-26T10:07:00-05:00,waiting for manager approval
+INQ-1176,sales,send_quote,2026-05-08T09:22:00-05:00,2026-05-08T09:33:00-05:00,
+INQ-1088,sales,qualify,2026-04-09 10:28,2026-04-09 10:52,missing details
+INQ-1064,intake,triage,2026-04-07T09:48:00-05:00,2026-04-07T09:51:00-05:00,waiting for someone to start
+INQ-1160,intake,triage,2026-05-22T15:30:00,2026-05-22T15:41:00,
+INQ-1140,customer,site_details,2026-03-16T19:12:00,2026-03-16T19:12:00,waiting for customer reply
+INQ-1190,customer,customer_reply,2026-05-09T00:00:00-05:00,2026-05-09T00:00:00-05:00,
+INQ-1013,sales,send_quote,2026-06-03T12:33:00,2026-06-03T12:42:00,
+INQ-1116,estimator ,estimate,2026-05-20 12:45,2026-05-20 13:26,out of office
+INQ-1049,intake,triage,2026-02-11T14:32:00Z,2026-02-11T14:45:00Z,
+INQ-1033,sales,qualify,2026-03-16 15:43,2026-03-16 15:58,
+INQ-1166,estimator,estimate,2026-03-02T16:05:00Z,2026-03-02T17:27:00Z,
+INQ-1051,estimator,estimate,2026-04-28T15:01:00Z,2026-04-28T16:00:00Z,in the ueue
+INQ-1039,intake,triage,2026-04-28T12:50:00,2026-04-28T12:55:00,
+INQ-1069,intake,triage,2026-02-04T11:35:00-05:00,2026-02-04T11:50:00-05:00,in the queue
+INQ-1155,customer,customer_reply,2026-02-18 16:40,2026-02-18 16:40,
+INQ-1049,manager,manager_approval,2026-02-12 12:10,2026-02-12 12:24,awaiting approval
+INQ-1006,estimator,estimate,2026-03-31T13:14:00,2026-03-31T13:54:00,
+INQ-1074,sales,send_quote,2026-03-03T13:22:00-05:00,2026-03-03T13:28:00-05:00,
+INQ-1013,estimator ,estimate,2026-06-03 09:09,,
+INQ-1151,manager,manager_approval,2026-03-18T09:45:00,2026-03-18T09:58:00,
+INQ-1156,customer,customer_reply,2026-05-20 18:43,2026-05-20 18:43,
+INQ-1004,customer,site_details,2026-05-27 03:11,2026-05-27 03:11,customer has not answered
+INQ-1033,sales,qualify,2026-03-18T15:32:00Z,2026-03-18T15:57:00Z,
+INQ-1064,sales,follow_up,2026-04-08T09:32:00-05:00,2026-04-08T09:36:00-05:00,
+INQ-1088,sales,send_quote,2026-04-14T10:14:00,2026-04-14T10:28:00,Sat in the shared inbox
+INQ-1061,intake,triage,2026-05-15 16:00,2026-05-15 16:09,
+INQ-1194,estimator,estimate,2026-05-15T17:51:00Z,2026-05-15T19:17:00Z,sat in the shared inbox
+INQ-1179,sales,follow_up,2026-05-08 14:22,2026-05-08 14:35,waiting for someone to chase
+INQ-1130,customer,site_details,2026-04-08 05:11,2026-04-08 05:11,
+INQ-1127,estimator,estimate,2026-03-10 11:38,2026-03-10 13:09,away on leave
+INQ-1156,sales ,qualify,2026-05-19 11:27,2026-05-19 11:55,
+INQ-1030,intake,received,2026-03-16T11:55:00-05:00,2026-03-16T11:55:00-05:00,
+INQ-1168,intake,received,2026-04-17T18:11:00Z,2026-04-17T18:11:00Z,
+INQ-1043,sales,send_quote,2026-02-03T11:08:00-05:00,2026-02-03T11:18:00-05:00,in the queue
+INQ-1104,intake,triage,2026-05-26T19:45:00Z,2026-05-26T19:55:00Z,in the queue
+INQ-1104,sales,send_quote,2026-06-01T10:09:00-05:00,2026-06-01T10:12:00-05:00,
+INQ-1075,estimator,estimate,2026-05-19T10:35:00-05:00,2026-05-19 05:06,had to ask for the details again
+INQ-1179,sales,send_quote,2026-05-07T16:46:00-05:00,2026-05-07T16:56:00-05:00,
+INQ-1059,customer,customer_reply,2026-03-24T16:58:00-05:00,2026-03-24T16:58:00-05:00,asked them for details
+INQ-1069,sales,follow_up,2026-02-10T16:55:00-05:00,2026-02-10T16:57:00-05:00,nobody told us it was ready
+INQ-1067,estimator,estimate,2026-04-01 09:47,2026-04-01 10:08,missing details
+INQ-1020,estimator,estimate,2026-02-23T20:31:00Z,2026-02-23T21:35:00Z,
+INQ-1176,intake,received,2026-05-06 14:24,2026-05-06 14:24,
+INQ-1015,estimator,estimate,2026-06-02 12:57,2026-06-02 14:07,
+INQ-1061,ESTIMATOR,estimate,2026-05-18T13:10:00-05:00,2026-05-18T14:03:00-05:00,needed details were not passed along
+INQ-1049,intake,received,2026-02-10 18:23,2026-02-10 18:23,
+INQ-1039,sales,qualify,2026-04-28 13:07,2026-04-28 13:25,
+INQ-1080,sales,follow_up,2026-02-11T18:01:00Z,2026-02-11T18:17:00Z,
+INQ-1074,customer,customer_reply,2026-03-03 16:35,2026-03-03 16:35,waiting on the other side
+INQ-1147,estimator,estimate,2026-04-24T09:24:00,2026-04-24T10:47:00,away on leave
+INQ-1166,intake,triage,2026-03-02T14:31:00Z,2026-03-02T14:43:00Z,
+INQ-1067,manager,manager_approval,2026-04-01T19:51:00Z,2026-04-01T20:03:00Z,IN THE APPROVAL QUEUE
+INQ-1137,sales,send_quote,2026-02-25 12:11,2026-02-25 12:16,HAD TO CHASE FOR AN ANSWER
+INQ-1067,sales,send_quote,2026-04-01T21:05:00Z,2026-04-01T21:15:00Z,NO ONE WAS ASSIGNED YET
+INQ-1061,sales,send_quote,2026-05-18T16:43:00,2026-05-18T16:53:00,nobody picked it up
+INQ-1155,estimator,estimate,2026-02-17T10:32:00,2026-02-17T11:55:00,nobody picked it up
+INQ-1049,customer,customer_reply,2026-02-13T23:02:00-05:00,2026-02-13T23:02:00-05:00,
+INQ-1140,sales,send_quote,2026-03-20 14:42,2026-03-20 14:51,nobody told us it was ready
+INQ-1121,intake,received,2026-05-06 10:30,2026-05-06 10:30,
+INQ-1067,sales,follow_up,2026-04-02T17:50:00Z,2026-04-02T18:01:00Z,"no update, had to ask"
+INQ-1015,manager,manager_approval,2026-06-03T15:19:00Z,2026-06-03T15:35:00Z,needs sign off
+INQ-1088,intake,received,2026-04-08T21:38:00Z,2026-04-08T21:38:00Z,
+INQ-1059,customer,site_details,2026-03-04T02:20:00Z,2026-03-04T02:20:00Z,waiting on the other side
+INQ-1036,intake,received,2026-05-01T16:52:00,2026-05-01T16:52:00,
+INQ-1143,sales,qualify,2026-02-05T11:10:00,2026-02-05T11:21:00,had to ask for the details again
+INQ-1171,sales,qualify,2026-02-04T11:40:00-05:00,2026-02-04T12:02:00-05:00,needed details were not passed along
+INQ-1144,sales,qualify,2026-04-27 11:22,2026-04-27 11:44,needed details were not passed along
+INQ-1033,manager,manager_approval,2026-03-23T14:44:00-05:00,2026-03-23T15:04:00-05:00,
+INQ-1083,sales,qualify,2026-05-21T17:17:00Z,2026-05-21T17:51:00Z,had to ask for the details again
+INQ-1171,sales,send_quote,2026-02-10 15:00,2026-02-10 15:13,
+INQ-1080,sales,send_quote,2026-02-09T12:30:00,2026-02-09T12:43:00,no one was assigned yet
+INQ-1166,customer,customer_reply,2026-03-03 17:41,2026-03-03 17:41,waiting on the other side
+INQ-1096,customer,site_details,2026-03-09T20:01:00-05:00,2026-03-09T20:01:00-05:00,waiting for customer reply
+INQ-1155,intake,triage,2026-02-13 10:36,2026-02-13 10:40,nobody picked it up
+INQ-1179,intake,triage,2026-05-06T09:29:00,2026-05-06T09:40:00,nobody picked it up
+INQ-1067,sales ,qualify,2026-03-30T16:20:00Z,2026-03-30T16:36:00Z,nobody pcked it up
+INQ-1023,sales,follow_up,2026-03-16T11:57:00,2026-03-16T12:06:00,nobody told us it was ready
+INQ-1028,intake,triage,2026-03-25T16:34:00Z,2026-03-25T16:39:00Z,waiting on approval
+INQ-1140,intake,triage,2026-03-16 10:09,2026-03-16 10:19,
+INQ-1137,intake,triage,2026-02-23T10:15:00-05:00,2026-02-23T10:17:00-05:00,
+INQ-1043,manager,manager_approval,2026-02-03T10:20:00,2026-02-03T10:38:00,
+INQ-1025,sales,send_quote,2026-03-02 09:32,2026-03-02 09:40,hadto chase for an answer
+INQ-1101,intake,triage,2026-05-13 10:03,2026-05-13 10:09,no one was assigned yet
+INQ-1010,sales,qualify,2026-05-04 09:57,2026-05-04 10:07,nobody picked it up
+INQ-1080,sales,qualify,2026-02-02T11:57:00-05:00,2026-02-02T12:16:00-05:00,Missing details
+INQ-1147,sales,send_quote,2026-04-24T14:17:00,2026-04-24T14:26:00,
+INQ-1096,sales,follow_up,2026-03-11 16:30,2026-03-11 16:38,no update was sent
+INQ-1086,estimator,estimate,2026-03-24T14:02:00Z,2026-03-24T14:45:00Z,
+INQ-1107,INTAKE,triage,2026-05-18T09:30:00,2026-05-18T09:37:00,
+INQ-1127,sales,send_quote,2026-03-12T16:05:00-05:00,2026-03-12T16:17:00-05:00,
+INQ-1144,estimator,estimate,2026-04-30T09:29:00-05:00,2026-04-30T10:31:00-05:00,owner is on holiday
+INQ-1184,customer,customer_reply,2026-03-24T05:08:00-05:00,2026-03-24T05:08:00-05:00,waiting on the other side
+INQ-1088,intake,received,2026-04-08T21:38:00Z,2026-04-08T21:38:00Z,
+INQ-1020,sales,qualify,2026-02-17 10:04,2026-02-17 10:41,nobody picked it up
+INQ-1162,customer,customer_reply,2026-03-21 03:25,2026-03-21 03:25,
+INQ-1090,MANAGER,manager_approval,2026-04-02T16:52:00-05:00,2026-04-02T16:59:00-05:00,
+INQ-1046,manager,manager_approval,2026-04-20T15:11:00,2026-04-20T15:22:00,
+INQ-1059,intake,received,2026-03-03T18:16:00Z,2026-03-03T18:16:00Z,
+INQ-1046,sales,send_quote,2026-04-20T21:18:00Z,2026-04-20T21:34:00Z,nobody picked it up
+INQ-1051,sales,follow_up,2026-05-04T16:33:00Z,2026-05-04T16:35:00Z,
+INQ-1104,intake ,received,2026-05-26 12:56,2026-05-26 12:56,
+INQ-1162,customer,site_details,2026-03-20T00:49:00,2026-03-20T00:49:00,customer has not answered
+INQ-1168,sales,send_quote,2026-04-22T20:39:00Z,2026-04-22T20:47:00Z,
+INQ-1140,sales,qualify,2026-03-16 11:30,2026-03-16 11:47,waiting for someone to start
+INQ-1166,sales,qualify,2026-03-02 09:53,2026-03-02 10:01,no one was assigned yet
+INQ-1184,intake,triage,2026-03-16 09:54,2026-03-16 09:59,No one was assigned yet
+INQ-1194,manager,manager_approval,2026-05-18 10:24,2026-05-18 10:34,no update
+INQ-1127,customer,site_details,2026-03-03 13:17,2026-03-03 13:17,awaiting vendor confirmation
+INQ-1190,intake,received,2026-04-29T19:03:00Z,2026-04-29T19:03:00Z,
+INQ-1187,customer,customer_reply,2026-02-24T04:38:00Z,2026-02-24T04:38:00Z,
+INQ-1166,intake,received,2026-03-01 08:01,2026-03-01 08:01,
+INQ-1023,manager,manager_approval,2026-03-11 11:40,2026-03-11 11:56,owner is on holiday
+INQ-1049,sales,send_quote,2026-02-13T10:50:00,2026-02-13T10:56:00,no update was sent
+INQ-1083,sales,send_quote,2026-05-22 13:42,2026-05-22 13:50,nobody pickd it up
+INQ-1117,sales,qualify,2026-03-16T12:01:00,2026-03-16T12:24:00,
+INQ-1030,intake,received,2026-03-16T11:55:00-05:00,2026-03-16T11:55:00-05:00,
+INQ-1090,sales,send_quote,2026-04-07T14:09:00Z,2026-04-07T14:14:00Z,
+INQ-1137,manager,manager_approval,2026-02-24T14:02:00,2026-02-24T14:09:00,Nobody has looked at it
+INQ-1069,manager,manager_approval,2026-02-10 10:14,2026-02-10 10:17,in the approval queue
+INQ-1117,intake,triage,2026-03-16T14:56:00Z,2026-03-16T15:03:00Z,waiting for someone to start
+INQ-1023,customer,customer_reply,2026-03-11T22:17:00Z,2026-03-11T22:17:00Z,asked them for details
+INQ-1069,sales,send_quote,2026-02-10T10:53:00-05:00,2026-02-10T11:05:00-05:00,
+INQ-1086,sales,send_quote,2026-03-26T20:08:00Z,2026-03-26T20:21:00Z,in the queue
+INQ-1036,customer,customer_reply,2026-05-04 17:18,2026-05-04 17:18,awaiting vendor confirmation
+INQ-1101,manager,manager_approval,2026-05-14T20:01:00Z,2026-05-14T20:07:00Z,
+INQ-1117,customer,customer_reply,2026-03-19 14:59,2026-03-19 14:59,waiting for customer reply
+INQ-1124,sales,qualify,2026-05-29T14:16:00Z,2026-05-29T14:37:00Z,waiting for someone to start
+INQ-1180,sales,send_quote,2026-03-19 10:34,2026-03-19 10:41,
+INQ-1144,customer,customer_reply,2026-04-30T20:19:00,2026-04-30T20:19:00,
+INQ-1075,manager,manager_approval,2026-05-19 12:41,2026-05-19 12:51,in the approval queue
+INQ-1156,intake,received,2026-05-19T15:37:00Z,2026-05-19T15:37:00Z,
+INQ-1112,intake,triage,2026-04-30 11:26,2026-04-30 11:34,no one was assigned yet
+INQ-1094,sales,qualify,2026-03-03 09:26,2026-03-03 09:48,nobody picked it up
+INQ-1194,sales,follow_up,2026-05-21 10:38,2026-05-21 10:47,waiting for someone to chase
+INQ-1107,estimator,estimate,2026-05-21 11:04,2026-05-21 11:49,away on leave
+INQ-1151,customer,customer_reply,2026-03-18T17:54:00-05:00,2026-03-18T17:54:00-05:00,customer has not answered
+INQ-1144,customer,site_details,2026-04-27T16:47:00,2026-04-27T16:47:00,awaiting vendr confirmation
+INQ-1101,customer,customer_reply,2026-05-16T20:06:00-05:00,2026-05-16T20:06:00-05:00,customer has not answered
+INQ-1162,intake,triage,2026-03-19 12:23,2026-03-19 12:26,Waiting for someone to start
+INQ-1155,intake,received,2026-02-13T13:00:00Z,2026-02-13T13:00:00Z,
+INQ-1130,customer,customer_reply,2026-04-17 13:37,2026-04-17 13:37,awaiting vendor confirmation
+INQ-1171,intake,received,2026-02-04 08:04,2026-02-04 08:04,
+INQ-1033,customer,customer_reply,2026-03-26T15:39:00-05:00,2026-03-26T15:39:00-05:00,waiting on the other side
+INQ-1033,intake,triage,2026-03-16T11:08:00-05:00,2026-03-16T11:19:00-05:00,
+INQ-1101,sales,qualify,2026-05-13T11:30:00,2026-05-13T11:55:00,waiting on approval
+INQ-1086,intake,received,2026-03-22T15:39:00,2026-03-22T15:39:00,
+INQ-1067,customer,site_details,2026-03-31 16:48,2026-03-31 16:48,waiting on the other side
+INQ-1083,customer,site_details,2026-05-22 09:27,2026-05-22 09:27,AWAITING VENDOR CONFIRMATION
+INQ-1151,SALES,qualify,2026-03-13T15:34:00,2026-03-13T16:00:00,
+INQ-1166,manager,manager_approval,2026-03-02T15:41:00-05:00,2026-03-02T15:52:00-05:00,
+INQ-1039,INTAKE,received,2026-04-28 12:24,2026-04-28 12:24,
+INQ-1179,manager,manager_approval,2026-05-07T12:27:00,2026-05-07T12:48:00,in the approval queue
+INQ-1069,customer,customer_reply,2026-02-10 15:16,2026-02-10 15:16,
+INQ-1160,sales,qualify,2026-05-22T16:15:00-05:00,,had to ask for the details again
+INQ-1010,estimator,estimate,2026-05-05 10:25,2026-05-05 06:01,waiting for someone to start
+INQ-1162,sales,qualify,2026-03-19T13:06:00,2026-03-19T13:15:00,sat in the shared inbox
+INQ-1039,estimator,estimate,2026-04-29T14:00:00Z,2026-04-29 03:57,had to ask for the details again
+INQ-1096,estimator,estimate,2026-03-10T14:42:00Z,2026-03-10T15:24:00Z,no one was assigned yet
+INQ-1049,sales,qualify,2026-02-11T17:06:00Z,2026-02-11T17:31:00Z,
+INQ-1067,intake,received,2026-03-29 17:25,2026-03-29 17:25,
+INQ-1088,manager,manager_approval,2026-04-14 09:00,2026-04-14 09:15,ower is on holiday
+INQ-1069,intake,received,2026-02-03 17:14,2026-02-03 17:14,
+INQ-1020,intake,triage,2026-02-17 09:26,2026-02-17 09:35,
+INQ-1013,intake,triage,2026-05-27 13:59,2026-05-27 14:08,Sat in the shared inbox
+INQ-1187,intake,triage,2026-02-17T10:26:00-05:00,2026-02-17T10:40:00-05:00,
+INQ-1056,sales,qualify,2026-03-23 09:41,2026-03-23 09:57,missing details
+INQ-1171,estimator,estimate,2026-02-04T12:43:00,2026-02-04T13:26:00,in the queue
+INQ-1194,sales,qualify,2026-05-15 12:18,2026-05-15 12:41,missing details
+INQ-1064,sales,send_quote,2026-04-07T21:46:00Z,2026-04-07T21:58:00Z,sat inthe shared inbox
+INQ-1160,customer,site_details,2026-05-24 03:06,2026-05-24 03:06,asked them for details
+INQ-1107,customer,customer_reply,2026-05-28 02:08,2026-05-28 02:08,
+INQ-1090,INTAKE,received,2026-04-01 14:32,2026-04-01 14:32,
+INQ-1194,intake,received,2026-05-15T10:16:00-05:00,2026-05-15T10:16:00-05:00,
+INQ-1101,sales,send_quote,2026-05-14 16:15,2026-05-14 16:24,
+INQ-1143,customer,customer_reply,2026-02-11 05:02,2026-02-11 05:02,
+INQ-1124,customer,customer_reply,2026-05-29 22:51,2026-05-29 22:51,awaiting vendor confirmation
+INQ-1121,sales,qualify,2026-05-06T17:11:00Z,2026-05-06T17:14:00Z,information was not in the handoff
+INQ-1051,intake,received,2026-04-27 15:22,2026-04-27 15:22,
+INQ-1033,estimator,estimate,2026-03-20T14:00:00Z,2026-03-20T14:56:00Z,person is away this week
+INQ-1023,estimator,estimate,2026-03-09T11:36:00-05:00,2026-03-09T12:27:00-05:00,nobody picked it up
+INQ-1180,intake,triage,2026-03-18 09:35,2026-03-18 09:44,
+INQ-1121,customer,customer_reply,2026-05-08 22:19,2026-05-08 22:19,asked them for details
+INQ-1101,estimator,estimate,2026-05-14T09:53:00-05:00,2026-05-14T10:50:00-05:00,no one was assgned yet
+INQ-1043,intake,received,2026-02-02T09:02:00-05:00,2026-02-02T09:02:00-05:00,
+INQ-1036,sales ,send_quote,2026-05-04T15:10:00,2026-05-04T15:28:00,
+INQ-1059,estimator,estimate,2026-03-04 09:10,2026-03-04 10:15,
+INQ-1013,customer ,site_details,2026-05-28T07:21:00Z,2026-05-28T07:21:00Z,
+INQ-1127,intake,triage,2026-03-02T14:40:00Z,2026-03-02T14:50:00Z,waiting for someone o start
+INQ-1156,sales,follow_up,2026-05-21T17:51:00Z,2026-05-21T18:08:00Z,
+INQ-1101,intake,received,2026-05-13T08:32:00-05:00,2026-05-13T08:32:00-05:00,
+INQ-1059,sales,send_quote,2026-03-24 11:54,2026-03-24 11:59,
+INQ-1130,intake,received,2026-04-03T15:38:00,2026-04-03T15:38:00,
+INQ-1074,manager,manager_approval,2026-03-03 12:05,2026-03-03 12:10,no update
+INQ-1074,estimator,estimate,2026-03-02 13:55,2026-03-02 14:50,sat in the shared inbox
+INQ-1083,intake,triage,2026-05-21 11:37,2026-05-21 11:44,sat in the shared inbox
+INQ-1030,intake,triage,2026-03-16T12:53:00,2026-03-16T13:00:00,waiting on approval
+INQ-1028,intake ,received,2026-03-24 17:06,2026-03-24 17:06,
+INQ-1075,intake,received,2026-05-18T12:48:00,2026-05-18T12:48:00,
+INQ-1086,intake,triage,2026-03-23 09:24,2026-03-23 09:36,In the queue
+INQ-1049,customer,site_details,2026-02-12 07:40,2026-02-12 07:40,waiting on the other side
+INQ-1127,manager,manager_approval,2026-03-12 11:24,2026-03-12 11:29,out of ffice
+INQ-1147,sales,qualify,2026-04-20T16:53:00Z,2026-04-20T17:19:00Z,sat in the shared inbox
+INQ-1006,manager,manager_approval,2026-03-31T20:10:00Z,2026-03-31T20:20:00Z,no update
+INQ-1028,estimator,estimate,2026-03-25 15:56,2026-03-25 16:10,out of office
+INQ-1184,sales,send_quote,2026-03-23 11:24,,had to chase for an answer
+INQ-1151,intake,received,2026-03-13T13:24:00-05:00,2026-03-13T13:24:00-05:00,
+INQ-1168,sales,follow_up,2026-04-23 10:38,2026-04-23 10:55,waiting for someone to chase
+INQ-1124,intake,received,2026-05-28T14:58:00-05:00,2026-05-28T14:58:00-05:00,
+INQ-1127,sales,follow_up,2026-03-13T11:45:00,2026-03-13T11:56:00,Had to chase for an answer
+INQ-1116,sales,qualify,2026-05-19 12:45,2026-05-19 13:08,in the queue
+INQ-1036,manager,manager_approval,2026-05-04T14:27:00,2026-05-04T14:39:00,
+INQ-1155,sales,send_quote,2026-02-18T10:31:00-05:00,2026-02-18T10:38:00-05:00,Nobody picked it up
+INQ-1110,customer,customer_reply,2026-03-14T09:10:00-05:00,2026-03-14T09:10:00-05:00,
+INQ-1187,manager ,manager_approval,2026-02-23 15:04,2026-02-23 15:19,
+INQ-1051,intake,triage,2026-04-27T15:45:00,2026-04-27T15:49:00,sat in the shared inbox
+INQ-1056,intake,received,2026-03-20T13:51:00,2026-03-20T13:51:00,
+INQ-1194,intake,triage,2026-05-15T10:41:00,2026-05-15T10:55:00,
+INQ-1116,intake,received,2026-05-19T12:22:00-05:00,2026-05-19T12:22:00-05:00,
+INQ-1015,intake,received,2026-05-29 14:00,2026-05-29 14:00,
+INQ-1046,customer,customer_reply,2026-04-21 00:59,2026-04-21 00:59,waiting for customer reply
+INQ-1112,intake,received,2026-04-30 11:13,2026-04-30 11:13,
+INQ-1151,sales,follow_up,2026-03-19 16:11,2026-03-19 16:13,had to chase for an answer
+INQ-1110,manager,manager_approval,2026-03-12 16:35,2026-03-12 16:53,needs sign off
+INQ-1090,intake,triage,2026-04-01T15:19:00,2026-04-01T15:25:00,nobody picked it up
+INQ-1083,estimator,estimate,2026-05-22 10:16,2026-05-22 11:15,waiting on apprval
+INQ-1107,manager,manager_approval,2026-05-21T18:02:00Z,2026-05-21T18:14:00Z,approver has not looked yet
+INQ-1137,customer,site_details,2026-02-24T02:38:00,2026-02-24T02:38:00,customer has not answered
+INQ-1130,manager,manager_approval,2026-04-08T14:57:00-05:00,2026-04-08T15:06:00-05:00,
+INQ-1075,sales,send_quote,2026-05-20T13:15:00,2026-05-20T13:20:00,
+INQ-1176,estimator,estimate,2026-05-07 09:23,2026-05-07 10:15,
+INQ-1130,legal,legal_review,2026-04-16T19:30:00Z,2026-04-16T19:38:00Z,WAITING FOR LEGAL
+INQ-1025,manager,manager_approval,2026-02-27T18:15:00Z,2026-02-27T18:25:00Z,
+INQ-1160,sales,qualify,2026-05-22T16:15:00-05:00,,had to ask for the details again
+INQ-1180,intake,received,2026-03-17 12:01,2026-03-17 12:01,
+INQ-1151,intake,triage,2026-03-13T14:52:00-05:00,2026-03-13T15:00:00-05:00,nobody picked it up
+INQ-1137,sales,qualify,2026-02-23T16:01:00Z,2026-02-23T16:13:00Z,in the queue
+INQ-1134,intake,triage,2026-05-08 16:06,2026-05-08 16:12,
+INQ-1013,sales,qualify,2026-05-27 15:17,2026-05-27 15:31,NEEDED DETAILS WERE NOT PASSED ALONG
+INQ-1086,manager,manager_approval,2026-03-26 11:44,2026-03-26 11:55,waiting for manager approval
+INQ-1046,sales,qualify,2026-04-20T11:53:00-05:00,2026-04-20T12:04:00-05:00,
+INQ-1010,customer,customer_reply,2026-05-06T19:57:00Z,2026-05-06T19:57:00Z,
+INQ-1162,sales,send_quote,2026-03-20 11:12,2026-03-20 11:20,in the queue
+INQ-1094,manager,manager_approval,2026-03-03T13:26:00-05:00,2026-03-03 07:40,
+INQ-1190,manager,manager_approval,2026-05-08 11:15,2026-05-08 11:24,waiting on budget approval
+INQ-1107,intake,received,2026-05-16T10:37:00-05:00,2026-05-16T10:37:00-05:00,
+INQ-1171,legal,legal_review,2026-02-09T15:20:00-05:00,2026-02-09T15:55:00-05:00,
+INQ-1124,estimator,estimate,2026-05-29T09:50:00-05:00,2026-05-29T10:36:00-05:00,
+INQ-1033,estimator,estimate,2026-03-18T09:00:00,2026-03-18T10:02:00,waiting for someone to start
+INQ-1116,sales,send_quote,2026-05-21 14:28,2026-05-21 14:39,
+INQ-1088,customer,site_details,2026-04-09 21:22,2026-04-09 21:22,
+INQ-1184,sales,follow_up,2026-03-24T14:42:00-05:00,2026-03-24T14:55:00-05:00,"no update, had to ask"
+INQ-1121,estimator,estimate,2026-05-08T12:17:00,2026-05-08T12:54:00,
+INQ-1168,legal,legal_review,2026-04-22T19:06:00Z,2026-04-22T19:34:00Z,
+INQ-1107,sales,follow_up,2026-05-29T15:55:00Z,2026-05-29T16:05:00Z,Nobody told us it was ready
+INQ-1134,customer,site_details,2026-05-11T19:13:00Z,2026-05-11T19:13:00Z,waiting on the other side
+INQ-1156,manager,manager_approval,,2026-05-20T13:06:00-05:00,
+INQ-1112,manager,manager_approval,2026-05-04T11:08:00,2026-05-04 05:14,
+INQ-1180,estimator,estimate,2026-03-18 12:28,2026-03-18 14:18,Sat in the shared inbox
+INQ-1184,estimator,estimate,2026-03-18 11:16,2026-03-18 12:01,away onleave
+INQ-1015,sales,qualify,2026-05-29T16:33:00,2026-05-29T16:53:00,waiting for someone to start
+INQ-1180,manager,manager_approval,2026-03-19T09:06:00-05:00,2026-03-19T09:18:00-05:00,
+INQ-1110,sales,send_quote,2026-03-13 09:17,2026-03-13 09:23,in the queue
+INQ-1151,sales,send_quote,2026-03-18T10:12:00-05:00,2026-03-18T10:23:00-05:00,
+INQ-1143,intake,received,2026-02-04T17:17:00-05:00,2026-02-04T17:17:00-05:00,
+INQ-1010,sales,send_quote,2026-05-06 12:07,2026-05-06 12:17,
+INQ-1025,intake,triage,2026-02-25 16:42,2026-02-25 16:52,
+INQ-1036,SALES,qualify,2026-05-04 10:39,2026-05-04 10:56,IN THE QUEUE
+INQ-1140,customer,customer_reply,2026-03-20T17:17:00-05:00,2026-03-20T17:17:00-05:00,Asked them for details
+INQ-1112,estimator,estimate,,2026-04-30 15:48,MISSING DETAILS
+INQ-1180,customer,customer_reply,2026-03-19 15:01,2026-03-19 15:01,waiting on the other side
+INQ-1059,intake,triage,2026-03-03T13:27:00-05:00,2026-03-03T13:37:00-05:00,
+INQ-1147,intake,received,2026-04-20 08:07,2026-04-20 08:07,
+INQ-1187,sales,qualify,2026-02-17 11:24,2026-02-17 11:47,
+INQ-1176,intake,triage,2026-05-06 15:21,2026-05-06 15:26,no one was assigned yet
+INQ-1155,manager,manager_approval,2026-02-18T09:55:00-05:00,2026-02-18T10:13:00-05:00,waiting on budget approval
+INQ-1059,manager,manager_approval,2026-03-23 14:15,2026-03-23 14:24,Owner is on holiday
+INQ-1061,customer,site_details,2026-05-18T12:06:00,2026-05-18T12:06:00,waiting for customer reply
+INQ-1015,sales,qualify,2026-06-02T10:47:00-05:00,2026-06-02T11:09:00-05:00,
+INQ-1107,sales,qualify,2026-05-18T10:50:00-05:00,2026-05-18T10:59:00-05:00,in the queue
+INQ-1094,intake,received,2026-03-02 16:47,2026-03-02 16:47,
+INQ-1117,intake,received,2026-03-15T16:25:00-05:00,2026-03-15T16:25:00-05:00,
+INQ-1064,sales,qualify,2026-04-07T10:52:00-05:00,2026-04-07T11:15:00-05:00,Information was not in the handoff
+INQ-1180,sales,qualify,2026-03-18 11:28,2026-03-18 11:40,missing info from the earlier step
+INQ-1064,estimator,estimate,2026-04-07T13:42:00-05:00,2026-04-07T14:45:00-05:00,
+INQ-1046,intake,triage,2026-04-20T10:35:00,2026-04-20T10:46:00,no one was assigned yet
+INQ-1140,manager,manager_approval,2026-03-19 11:39,2026-03-19 11:56,approver has not looked yet
+INQ-1015,intake,received,2026-05-29 14:00,2026-05-29 14:00,
+INQ-1049,intake,triage,2026-02-11T14:32:00Z,2026-02-11T14:45:00Z,
+INQ-1006,intake,received,2026-03-25T16:27:00Z,2026-03-25T16:27:00Z,
+INQ-1004,manager,manager_approval,2026-06-03T16:40:00Z,2026-06-03T16:54:00Z,nobody has looked at it
+INQ-1144,sales,send_quote,2026-04-30 12:36,2026-04-30 12:46,
+INQ-1075,sales,qualify,2026-05-18T13:42:00,2026-05-18T13:52:00,
+INQ-1074,sales,follow_up,2026-03-04T10:47:00-05:00,2026-03-04T10:59:00-05:00,
+INQ-1094,customer,customer_reply,2026-03-05T05:42:00Z,2026-03-05T05:42:00Z,awaiting vendor confirmation
+INQ-1171,legal,legal_review,2026-02-10 13:33,2026-02-10 14:04,contract check by counsel
+INQ-1013,intake,received,2026-05-27T18:07:00Z,2026-05-27T18:07:00Z,
+INQ-1023,intake,triage,2026-03-09 09:25,2026-03-09 09:30,in the queue
+INQ-1171,manager,manager_approval,2026-02-05 16:32,2026-02-05 16:48,
+INQ-1104,customer,customer_reply,2026-06-01 19:37,2026-06-01 19:37,waiting for customer reply
+INQ-1107,legal,legal_review,2026-05-27T15:00:00-05:00,2026-05-27T15:37:00-05:00,
+INQ-1184,manager,manager_approval,2026-03-20 16:00,2026-03-20 16:16,
+INQ-1020,customer,site_details,2026-02-20T18:47:00,2026-02-20T18:47:00,Customer has not answered
+INQ-1075,customer,customer_reply,2026-05-20 19:16,2026-05-20 19:16,
+INQ-1039,customer,customer_reply,2026-05-01 11:14,2026-05-01 11:14,waiting for customer reply
+INQ-1083,manager,manager_approval,2026-05-22 13:18,2026-05-22 13:31,waiting on budget approval
+INQ-1160,estimator,estimate,2026-05-26 11:23,2026-05-26 11:41,
+INQ-1107,sales,send_quote,2026-05-27T16:09:00-05:00,2026-05-27T16:12:00-05:00,
+INQ-1046,sales,follow_up,2026-04-21T14:02:00,2026-04-21T14:16:00,
+INQ-1056,sales,follow_up,2026-03-24 12:29,2026-03-24 12:42,
+INQ-1117,estimator,estimate,2026-03-16 13:07,2026-03-16 07:38,waiting for someone to start
+INQ-1004,manager,manager_approval,2026-06-02T15:37:00Z,2026-06-02T15:44:00Z,approver has not looked yet
+INQ-1130,sales,send_quote,2026-04-17T14:42:00Z,2026-04-17T14:50:00Z,"no update, had to ask"
+INQ-1127,intake,received,2026-03-01 16:04,2026-03-01 16:04,
+INQ-1130,intake,triage,2026-04-07 10:26,2026-04-07 10:36,in the queue
+INQ-1179,customer,customer_reply,2026-05-08 13:37,2026-05-08 13:37,waiting on the other side
+INQ-1124,sales,send_quote,2026-05-29 15:34,2026-05-29 15:41,
+INQ-1140,estimator,estimate,2026-03-19 09:18,2026-03-19 10:57,
+INQ-1069,sales,follow_up,2026-02-10T16:55:00-05:00,2026-02-10T16:57:00-05:00,nobody told us it was ready
+INQ-1134,manager,manager_approval,2026-05-12T21:26:00Z,2026-05-12T21:37:00Z,IN THE APPROVAL QUEUE
+INQ-1056,sales,send_quote,2026-03-24T10:21:00,2026-03-24T10:31:00,Waiting for someone to chase
+INQ-1074,sales,qualify,2026-03-02 11:36,2026-03-02 11:43,
+INQ-1143,manager,manager_approval,2026-02-09 12:26,2026-02-09 12:35,approver has not looked yet
+INQ-1124,sales,follow_up,2026-06-01 16:06,2026-06-01 16:19,
+INQ-1176,intake,triage,2026-05-06 15:21,2026-05-06 15:26,no one was assigned yet
+INQ-1080,estimator,estimate,2026-02-02 15:52,2026-02-02 16:41,
+INQ-1171,intake,received,2026-02-04 08:04,2026-02-04 08:04,
+INQ-1184,intake,received,2026-03-15T16:13:00,2026-03-15T16:13:00,
+INQ-1064,customer,customer_reply,2026-04-07 23:21,2026-04-07 23:21,waiting for customer reply
+INQ-1151,estimator,estimate,2026-03-16T14:00:00Z,2026-03-16T14:49:00Z,missing details
+INQ-1051,sales,qualify,2026-04-28 09:00,2026-04-28 03:25,missing info from the earlier step
+INQ-1121,manager,manager_approval,2026-05-08T13:46:00,2026-05-08T13:54:00,
+INQ-1190,sales,send_quote,2026-05-08T11:35:00,2026-05-08T11:44:00,sat in the shared inbox
+INQ-1036,estimator,estimate,2026-05-04 11:35,2026-05-04 12:34,Nobody picked it up
+INQ-1088,sales ,follow_up,2026-04-16T10:42:00,2026-04-16T10:47:00,waiting for someone to chase
+INQ-1155,sales,qualify,2026-02-13T12:02:00-05:00,2026-02-13T12:22:00-05:00,missing info from the earlier step
+INQ-1025,sales,follow_up,2026-03-03T09:56:00-05:00,2026-03-03T10:03:00-05:00,"no update, had to ask"
+INQ-1156,sales,send_quote,2026-05-20 14:41,2026-05-20 14:52,
+INQ-1168,customer,customer_reply,2026-04-23 05:16,2026-04-23 05:16,
+INQ-1010,CUSTOMER,site_details,2026-05-04 22:05,2026-05-04 22:05,
+INQ-1030,sales,send_quote,2026-03-18 15:21,2026-03-18 15:35,waiting for someone to start
+INQ-1137,estimator,estimate,2026-02-24T10:45:00-05:00,2026-02-24T11:58:00-05:00,no one was assigned yet
+INQ-1086,sales,follow_up,2026-03-27 10:21,2026-03-27 10:30,nobody told us it was ready
+INQ-1023,intake,received,2026-03-08 07:50,2026-03-08 07:50,
+INQ-1190,intake,triage,2026-04-29T14:16:00,2026-04-29T14:21:00,sat in the shared inbox
+INQ-1004,sales,send_quote,2026-06-03 13:56,2026-06-03 14:05,
+INQ-1168,manager,manager_approval,2026-04-20T10:13:00-05:00,2026-04-20T10:22:00-05:00,
+INQ-1006,sales,qualify,2026-03-25T17:38:00Z,2026-03-25T17:54:00Z,nobody picked it up
+INQ-1171,intake,triage,2026-02-04 09:58,2026-02-04 10:04,
+INQ-1023,sales,send_quote,2026-03-11 12:25,2026-03-11 12:31,
+INQ-1121,sales,follow_up,2026-05-11T16:45:00Z,2026-05-11T16:58:00Z,"NO UPDATE, HAD TO ASK"
+INQ-1039,sales,send_quote,2026-04-30T10:00:00-05:00,2026-04-30T10:07:00-05:00,
+INQ-1023,sales,qualify,2026-03-09T10:21:00-05:00,2026-03-09T10:28:00-05:00,
+INQ-1162,MANAGER,manager_approval,2026-03-20 10:49,2026-03-20 11:02,
+INQ-1090,sales,follow_up,2026-04-08 15:47,2026-04-08 16:00,"no update, had to ask"
+INQ-1088,sales,send_quote,2026-04-14 15:25,2026-04-14 15:32,
+INQ-1124,intake,triage,2026-05-28T16:02:00,2026-05-28T16:08:00,
+INQ-1010,intake,triage,2026-05-04 09:14,2026-05-04 09:25,waiting on approval
+INQ-1030,MANAGER,manager_approval,2026-03-18 16:10,2026-03-18 16:22,waiing for manager approval
+INQ-1144,intake ,received,2026-04-25T16:33:00-05:00,2026-04-25T16:33:00-05:00,
+INQ-1187,sales,send_quote,2026-02-23 16:01,2026-02-23 16:12,in the queue
+INQ-1112,sales,qualify,2026-04-30T12:16:00-05:00,2026-04-30T12:51:00-05:00,waiting on approval
+INQ-1179,sales,qualify,2026-05-06 10:13,2026-05-06 10:25,
+INQ-1121,intake,triage,2026-05-06T11:00:00-05:00,2026-05-06T11:11:00-05:00,Waiting for someone to start
+INQ-1176,manager,manager_approval,2026-05-08T14:00:00Z,2026-05-08T14:12:00Z,approver has not looked yet
+INQ-1096,manager ,manager_approval,2026-03-10T11:20:00,2026-03-10T11:32:00,
+INQ-1094,sales,send_quote,2026-03-04 09:59,2026-03-04 10:11,
+INQ-1064,intake ,received,2026-04-07T13:53:00Z,2026-04-07T13:53:00Z,
+INQ-1030,sales,qualify,2026-03-16T13:37:00-05:00,2026-03-16T14:09:00-05:00,needed details were not passed along
+INQ-1043,intake,triage,2026-02-02 09:30,2026-02-02 09:38,in the queue
+INQ-1162,estimator,estimate,2026-03-20 10:05,2026-03-20 10:07,missing details
+INQ-1020,customer,customer_reply,2026-02-25 22:40,2026-02-25 22:40,asked them for details
+INQ-1147,manager,manager_approval,2026-04-22 12:53,2026-04-22 13:04,away on leave
+INQ-1004,intake,received,2026-05-25 14:18,2026-05-25 14:18,
+INQ-1168,estimator,estimate,2026-04-17T21:22:00Z,2026-04-17T21:52:00Z,no one was assigned yet
+INQ-1015,sales,follow_up,2026-06-04T09:30:00-05:00,2026-06-04T09:36:00-05:00,
+INQ-1096,sales,qualify,2026-03-09 11:39,2026-03-09 11:45,
+INQ-1134,estimator,estimate,2026-05-11T14:41:00,2026-05-11T16:02:00,No one was assigned yet
+INQ-1147,intake,triage,2026-04-20T11:32:00,2026-04-20T11:43:00,waiting for someone to start
+INQ-1104,sales,follow_up,2026-06-02T15:27:00,2026-06-02T15:40:00,
+INQ-1160,manager,manager_approval,2026-05-26T12:59:00,2026-05-26T13:08:00,approver has not looked yet
+INQ-1104,customer,site_details,2026-05-27T05:43:00-05:00,2026-05-27T05:43:00-05:00,awaiting vendor confirmation
+INQ-1030,estimator,estimate,2026-03-16T20:20:00Z,2026-03-16T21:21:00Z,missing details
+INQ-1168,intake,triage,2026-04-17T19:37:00Z,2026-04-17T19:48:00Z,
+INQ-1064,manager,manager_approval,2026-04-07T15:59:00-05:00,2026-04-07T16:11:00-05:00,needs sign off
+INQ-1033,intake,triage,2026-03-16T11:08:00-05:00,2026-03-16T11:19:00-05:00,
+INQ-1104,estimator,estimate,2026-05-27T09:23:00,2026-05-27T10:37:00,Waiting on approval

@@ -1,0 +1,8 @@
+# Days your team does not work, one date per line (YYYY-MM-DD).
+# These six are EXAMPLE dates used by the made up sample data. Replace them with your own.
+2026-02-16
+2026-03-17
+2026-04-03
+2026-04-06
+2026-05-01
+2026-05-25

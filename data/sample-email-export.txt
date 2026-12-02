@@ -1,0 +1,67 @@
+From: Customer A <contact@customer.example.test>
+To: sales.desk@team.example.test
+Date: Mon, 02 Mar 2026 09:12:00 -0500
+Subject: INQ-9001 quote for office fit out
+Message-ID: <m1.9001@customer.example.test>
+
+Hello, we would like a quote for a small fit out. Details are attached.
+===
+From: Sales Desk <sales.desk@team.example.test>
+To: contact@customer.example.test
+Date: Mon, 02 Mar 2026 11:40:00 -0500
+Subject: Re: INQ-9001 quote for office fit out
+Message-ID: <m2.9001@team.example.test>
+In-Reply-To: <m1.9001@customer.example.test>
+
+Thanks, we have passed this to estimating.
+===
+From: Estimating <estimating@team.example.test>
+To: sales.desk@team.example.test
+Date: Tue, 03 Mar 2026 15:05:00 -0500
+Subject: INQ-9001 estimate ready for approval
+Message-ID: <m3.9001@team.example.test>
+
+Estimate attached. Needs the manager to approve before it goes out.
+===
+From: Manager <manager@team.example.test>
+To: sales.desk@team.example.test
+Date: Fri, 06 Mar 2026 16:45:00 -0500
+Subject: Re: INQ-9001 estimate ready for approval
+Message-ID: <m4.9001@team.example.test>
+In-Reply-To: <m3.9001@team.example.test>
+
+Approved.
+===
+From: Sales Desk <sales.desk@team.example.test>
+To: contact@customer.example.test
+Date: Mon, 09 Mar 2026 10:20:00 -0400
+Subject: INQ-9001 your quote
+Message-ID: <m5.9001@team.example.test>
+
+Your quote is attached.
+===
+From: Customer A <contact@customer.example.test>
+To: sales.desk@team.example.test
+Date: Wed, 11 Mar 2026 08:02:00 -0400
+Subject: Re: INQ-9001 your quote
+Message-ID: <m6.9001@customer.example.test>
+In-Reply-To: <m5.9001@team.example.test>
+
+Looks good, please go ahead.
+===
+From: Customer B <contact@other-customer.example.test>
+To: sales.desk@team.example.test
+Date: Tue, 03 Mar 2026 13:30:00 -0500
+Subject: INQ-9002 price for a repair
+Message-ID: <m1.9002@other-customer.example.test>
+
+How much would a repair cost?
+===
+From: Sales Desk <sales.desk@team.example.test>
+To: contact@other-customer.example.test
+Date: Wed, 04 Mar 2026 09:15:00 -0500
+Subject: Re: INQ-9002 price for a repair
+Message-ID: <m2.9002@team.example.test>
+In-Reply-To: <m1.9002@other-customer.example.test>
+
+Here is a price.

@@ -1,0 +1,15 @@
+# your own files live in work/ and never get committed (only its note does)
+work/*
+!work/README.md
+# reports and drafts, wherever they are made
+results/
+reports/
+drafts/
+*.local.csv
+# secrets (this kit needs none, but never commit them)
+.env
+*.key
+# python and system
+__pycache__/
+*.pyc
+.DS_Store

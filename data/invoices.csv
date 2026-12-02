@@ -1,0 +1,344 @@
+job_id,role,step,started,finished,wait_reason
+INV-1035,vendor,vendor_query,2026-02-11 06:43,2026-02-11 06:43,waiting on the other side
+INV-1124,bookkeeper,po_match,2026-02-05T12:58:00Z,2026-02-05T13:20:00Z,
+INV-1090,finance_lead,finance_review,2026-05-18T13:50:00Z,2026-05-18T13:55:00Z,
+INV-1043,requester,coding,2026-03-11T12:46:00Z,2026-03-11T12:53:00Z,no one was assigned yet
+INV-1071,REQUESTER,coding,2026-02-17T09:10:00+01:00,2026-02-17T09:18:00+01:00,
+INV-1061,requester,coding,2026-02-04T09:46:00+01:00,2026-02-04T09:53:00+01:00,waiting for someone to start
+INV-1108,bookkeeper,payment_scheduled,2026-05-05 10:12,2026-05-05 10:27,waiting for someone to start
+INV-1030,bookkeeper,po_match,2026-04-20 10:16,2026-04-20 10:44,
+INV-1135,bookkeeper,payment_scheduled,2026-05-12 15:29,2026-05-12 15:44,
+INV-1082,finance lead,finance_review,2026-04-14T14:33:00,2026-04-14T14:56:00,awaiting approval
+INV-1043,finance_lead,finance_review,2026-03-16T09:00:00,2026-03-16T09:20:00,
+INV-1076,finance_lead,finance_review,2026-02-10 15:58,2026-02-10 16:07,
+INV-1095,budget_owner,budget_signoff,2026-04-22T09:41:00+01:00,2026-04-22T09:52:00+01:00,
+INV-1124,bookkeeper,payment_scheduled,2026-02-11 12:35,2026-02-11 12:46,"no update, had to ask"
+INV-1054,budget_owner,budget_signoff,2026-05-08T11:55:00Z,2026-05-08T12:04:00Z,
+INV-1028,finance_lead,finance_review,2026-05-28 10:43,2026-05-28 11:01,approer has not looked yet
+INV-1024,requester,received,2026-04-14 10:51,2026-04-14 10:51,
+INV-1082,budget_owner,budget_signoff,2026-04-15T11:08:00,2026-04-15T11:15:00,waiting on budget approval
+INV-1086,finance_lead,finance_review,2026-04-24 15:19,,nees sign off
+INV-1073,budget_owner,budget_signoff,2026-04-08 09:36,2026-04-08 09:49,in the approval queue
+INV-1076,bookkeeper,po_match,2026-02-09 11:00,2026-02-09 11:18,MISSING DETAILS
+INV-1054,bookkeeper,payment_scheduled,2026-05-08T13:42:00,2026-05-08T13:59:00,no one was assigned yet
+INV-1095,requester,coding,2026-04-20T16:12:00+01:00,2026-04-20T16:20:00+01:00,sat in the shared inbox
+INV-1087,requester,received,2026-05-08T13:22:00+01:00,2026-05-08T13:22:00+01:00,
+INV-1138,bookkeeper,po_match,2026-04-08 11:30,2026-04-08 11:51,
+INV-1146,budget_owner,budget_signoff,2026-05-04 09:54,2026-05-04 10:04,away on leave
+INV-1142,vendor,vendor_query,2026-04-22 15:40,2026-04-22 15:40,customer has not answered
+INV-1126,requester,received,2026-02-10 10:03,2026-02-10 10:03,
+INV-1100,finance_lead,finance_review,2026-02-10 11:11,2026-02-10 11:23,approver has not looked yet
+INV-1126,finance_lead,finance_review,2026-02-10T16:03:00+01:00,2026-02-10T16:17:00+01:00,
+INV-1048,vendor,vendor_query,2026-03-13T03:48:00Z,2026-03-13T03:48:00Z,waiting on the other side
+INV-1087,finance_lead,finance_review,2026-05-13 09:47,2026-05-13 09:56,awaiting approval
+INV-1064,budget_owner,budget_signoff,2026-04-27T13:47:00+01:00,2026-04-27T13:55:00+01:00,waiting on budget approval
+INV-1036,budget_owner,budget_signoff,2026-02-27T09:51:00+01:00,2026-02-27T10:03:00+01:00,waiting on budget approval
+INV-1071,finance_lead,finance_review,2026-02-19T16:04:00,2026-02-19T16:10:00,waiting for manage approval
+INV-1132,bookkeeper,po_match,2026-05-20 11:49,2026-05-20 12:23,information was not in the handoff
+INV-1079,requester,received,2026-04-28T17:18:00Z,2026-04-28T17:18:00Z,
+INV-1058,budget_owner,budget_signoff,2026-02-09T15:27:00+01:00,2026-02-09T15:35:00+01:00,needs sign off
+INV-1097,finance_lead,finance_review,2026-02-06 13:03,2026-02-06 13:07,
+INV-1132,finance_lead,finance_review,2026-05-21 13:50,2026-05-21 14:12,in the approval queue
+INV-1004,budget_owner,budget_signoff,2026-02-23T11:44:00Z,,
+INV-1149,finance_lead,finance_review,2026-04-20 16:40,2026-04-20 16:56,awaiting approval
+INV-1040,budget_owner,budget_signoff,2026-04-07T13:51:00+01:00,2026-04-07T14:04:00+01:00,
+INV-1020,requester,coding,2026-04-27T09:22:00Z,2026-04-27T09:36:00Z,waiting on approval
+INV-1156,requester,received,2026-03-01T12:15:00+01:00,2026-03-01T12:15:00+01:00,
+INV-1036,finance_lead,finance_review,2026-02-27 11:16,2026-02-27 11:31,
+INV-1071,bookkeeper,payment_scheduled,2026-02-19T15:36:00Z,2026-02-19T15:51:00Z,
+INV-1036,requester,received,2026-02-24 15:24,2026-02-24 15:24,
+INV-1106,budget_owner,budget_signoff,2026-05-11T15:38:00Z,2026-05-11T15:46:00Z,approver has not looked yet
+INV-1090,requester,received,2026-05-09T14:46:00+01:00,2026-05-09T14:46:00+01:00,
+INV-1067,budget_owner,budget_signoff,2026-05-20T12:07:00+01:00,,
+INV-1064,requester,coding,2026-04-27T09:26:00,2026-04-27T09:33:00,in the queue
+INV-1122,budget_owner,budget_signoff,2026-04-24T08:21:00Z,2026-04-24T08:28:00Z,approver has not looked yet
+INV-1152,budget_owner,budget_signoff,2026-02-19 14:39,2026-02-19 14:50,approver has not looked yet
+INV-1115,budget_owner,budget_signoff,2026-02-26 16:41,2026-02-26 16:51,
+INV-1138,budget_owner,budget_signoff,2026-04-09T10:33:00+01:00,2026-04-09T10:40:00+01:00,waiting on budget approval
+INV-1142,budget_owner,budget_signoff,2026-04-23T09:14:00+01:00,2026-04-23T09:17:00+01:00,
+INV-1149,REQUESTER,received,2026-04-20 11:19,2026-04-20 11:19,
+INV-1106,finance_lead,finance_review,2026-05-12T11:06:00Z,2026-05-12T11:25:00Z,NEEDS SIGN OFF
+INV-1073,finance_lead,finance_review,2026-04-08T13:13:00,2026-04-08T13:36:00,nobody has looked at it
+INV-1054,requester,coding,2026-05-07T14:17:00Z,2026-05-07T14:31:00Z,waiting on approval
+INV-1048,requester,coding,2026-03-11 11:56,2026-03-11 12:04,no one was assigned yet
+INV-1149,requester,coding,2026-04-20T12:32:00,2026-04-20T12:39:00,waiting for someone to start
+INV-1132,bookkeeper,payment_scheduled,2026-05-22T12:37:00,2026-05-22T12:48:00,"no update, had to ask"
+INV-1095,bookkeeper,po_match,2026-04-21T09:22:00,2026-04-21T09:27:00,nobody picked it up
+INV-1067,requester,received,2026-05-18 16:20,2026-05-18 16:20,
+INV-1009,requester,received,2026-02-27 14:08,2026-02-27 14:08,
+INV-1100,budget_owner,budget_signoff,2026-02-09T14:03:00,2026-02-09T14:19:00,awaiting approval
+INV-1045,finance_lead,finance_review,2026-03-04 11:44,2026-03-04 11:48,needs sign off
+INV-1090,bookkeeper,payment_scheduled,2026-05-18 16:17,2026-05-18 16:30,"no update, had to ask"
+INV-1126,requester,coding,2026-02-10 10:13,2026-02-10 10:23,waiting on approval
+INV-1024,BOOKKEEPER,payment_scheduled,2026-04-20T13:42:00,2026-04-20T13:52:00,"no update, had to ask"
+INV-1061,budget_owner,budget_signoff,2026-02-04T11:38:00Z,2026-02-04T11:46:00Z,
+INV-1004,finance_lead,finance_review,2026-02-23 13:35,2026-02-23 13:59,awaiting approval
+INV-1087,bookkeeper,payment_scheduled,2026-05-13 11:21,2026-05-13 11:26,HAD TO CHASE FOR AN ANSWER
+INV-1008,finance_lead,finance_review,2026-05-05T09:08:00,2026-05-05T09:23:00,approver has not looked yet
+INV-1021,budget_owner,budget_signoff,2026-02-05 09:02,2026-02-05 09:09,In the approval queue
+INV-1045,bookkeeper,payment_scheduled,2026-03-04 12:55,2026-03-04 13:07,sat in the shared inbox
+INV-1131,vendor,vendor_query,2026-03-25T22:48:00+01:00,2026-03-25T22:48:00+01:00,
+INV-1113,finance_lead,finance_review,2026-04-07 15:16,2026-04-07 15:24,waiting for manager approval
+INV-1097,budget_owner,budget_signoff,2026-02-06T12:23:00,2026-02-06T12:29:00,no update
+INV-1045,bookkeeper,po_match,2026-03-02 11:33,2026-03-02 11:39,informatio was not in the handoff
+INV-1061,bookkeeper,payment_scheduled,2026-02-09 11:39,2026-02-09 11:44,sat in the shared inbox
+INV-1131,budget_owner,budget_signoff,2026-03-26 10:41,2026-03-26 10:46,
+INV-1155,budget_owner,budget_signoff,2026-05-05 10:32,2026-05-05 10:35,approver has not looked yet
+INV-1061,bookkeeper,po_match,2026-02-04T11:00:00,2026-02-04T11:10:00,
+INV-1131,requester,received,2026-03-25T12:48:00Z,2026-03-25T12:48:00Z,
+INV-1108,requester,received,2026-05-01T07:34:00Z,2026-05-01T07:34:00Z,
+INV-1142,bookkeeper,payment_scheduled,2026-04-23T14:43:00+01:00,2026-04-23T14:52:00+01:00,waiting for someone to chase
+INV-1076,bookkeeper,payment_scheduled,2026-02-11T09:04:00,2026-02-11T09:09:00,in the queue
+INV-1118,BUDGET_OWNER,budget_signoff,2026-02-19T14:36:00+01:00,2026-02-19T14:45:00+01:00,away on leave
+INV-1051,budget_owner,budget_signoff,2026-03-06 16:30,2026-03-06 16:39,awaiting approval
+INV-1043,requester,received,2026-03-11 13:10,2026-03-11 13:10,
+INV-1082,requester,coding,2026-04-13 09:10,2026-04-13 09:22,waiting for someone to start
+INV-1067,bookkeeper ,po_match,2026-05-19 09:31,2026-05-19 10:06,
+INV-1146,requester,received,2026-04-29 09:12,2026-04-29 09:12,
+INV-1138,finance_lead,finance_review,2026-04-09T13:25:00+01:00,2026-04-09T13:36:00+01:00,Risk review before we go on
+INV-1095,bookkeeper,payment_scheduled,2026-04-22T15:15:00+01:00,2026-04-22T15:26:00+01:00,sat in the shared inbox
+INV-1076,requester,coding,2026-02-09T08:12:00Z,2026-02-09T08:19:00Z,
+INV-1020,bookkeeper,payment_scheduled,2026-04-28 10:08,2026-04-28 10:21,nobody picked it up
+INV-1103,bookkeeper,po_match,2026-03-12T13:25:00+01:00,2026-03-12T13:55:00+01:00,had to ask for the details again
+INV-1135,requester,coding,2026-05-08T08:50:00Z,2026-05-08T08:58:00Z,nobody picked it up
+INV-1051,requester,coding,2026-03-04T15:54:00+01:00,2026-03-04T16:01:00+01:00,in the queue
+INV-1131,bookkeeper,payment_scheduled,2026-03-26T14:12:00,2026-03-26T14:19:00,
+INV-1103,bookkeeper,payment_scheduled,2026-03-16 11:31,2026-03-16 11:48,
+INV-1090,requester,coding,2026-05-11T09:44:00+01:00,2026-05-11T09:55:00+01:00,no one was ssigned yet
+INV-1004,bookkeeper,po_match,2026-02-23T10:24:00+01:00,2026-02-23T10:44:00+01:00,
+INV-1126,budget_owner,budget_signoff,2026-02-10T13:51:00+01:00,2026-02-10T14:01:00+01:00,waiting for manager approval
+INV-1020,finance_lead,finance_review,2026-04-27 16:48,2026-04-27 10:52,
+INV-1013,requester,coding,2026-03-25T11:21:00,2026-03-25T11:30:00,In the queue
+INV-1058,budget_owner,budget_signoff,2026-02-09T15:27:00+01:00,2026-02-09T15:35:00+01:00,needs sign off
+INV-1082,finance_lead,finance_review,2026-04-16 09:13,2026-04-16 09:23,
+INV-1115,requester,coding,2026-02-26 11:36,2026-02-26 11:41,sat in the shared inbox
+INV-1076,budget_owner ,budget_signoff,2026-02-10 10:42,2026-02-10 10:52,needs sign off
+INV-1152,BOOKKEEPER,po_match,2026-02-18T16:04:00+01:00,2026-02-18T16:11:00+01:00,information was not in the handoff
+INV-1156,budget_owner,budget_signoff,2026-03-03T10:19:00,2026-03-03T10:24:00,in the approval queue
+INV-1030,requester,received,2026-04-19T10:26:00Z,2026-04-19T10:26:00Z,
+INV-1103,requester,received,2026-03-12 12:23,2026-03-12 12:23,
+INV-1015,requester,received,2026-05-02 07:51,2026-05-02 07:51,
+INV-1138,requester,coding,2026-04-08T10:38:00+01:00,2026-04-08T10:48:00+01:00,sat in the shared inbox
+INV-1071,requester,received,2026-02-14T10:19:00+01:00,2026-02-14T10:19:00+01:00,
+INV-1082,vendor,vendor_query,2026-04-13 17:00,2026-04-13 17:00,Awaiting vendor confirmation
+INV-1152,finance_lead,finance_review,2026-02-19T14:45:00,2026-02-19T15:03:00,
+INV-1090,bookkeeper,po_match,2026-05-11 11:16,2026-05-11 11:43,sat in the shared inbox
+INV-1108,finance_lead,finance_review,2026-05-05T09:03:00,2026-05-05T09:14:00,
+INV-1008,budget_owner,budget_signoff,2026-05-04 16:31,2026-05-04 16:41,awaiting approval
+INV-1021,bookkeeper,po_match,2026-02-04 10:13,2026-02-04 10:25,in the queue
+INV-1058,requester,received,2026-02-08T14:33:00,2026-02-08T14:33:00,
+INV-1061,finance_lead,finance_review,2026-02-09T09:36:00Z,,waiting on budget approval
+INV-1142,requester,coding,2026-04-22 10:12,2026-04-22 10:23,
+INV-1058,bookkeeper,payment_scheduled,2026-02-10T10:41:00+01:00,2026-02-10T10:48:00+01:00,
+INV-1004,budget_owner,budget_signoff,2026-02-23T11:44:00Z,,
+INV-1103,requester,coding,2026-03-12T12:01:00Z,2026-03-12T12:10:00Z,waiting on approval
+INV-1156,BOOKKEEPER,po_match,2026-03-02T10:09:00+01:00,2026-03-02T10:30:00+01:00,information was not in the handoff
+INV-1118,requester,received,2026-02-18T06:37:00Z,2026-02-18T06:37:00Z,
+INV-1095,requester,received,2026-04-20T15:23:00,2026-04-20T15:23:00,
+INV-1103,budget_owner,budget_signoff,2026-03-13T10:35:00+01:00,2026-03-13T10:49:00+01:00,awaiting approval
+INV-1028,requester,coding,2026-05-26T09:36:00+01:00,2026-05-26T09:51:00+01:00,no one was assigned yet
+INV-1079,finance_lead,finance_review,2026-04-29 16:11,2026-04-29 16:30,
+INV-1086,bookkeeper,payment_scheduled,2026-04-27T09:53:00Z,2026-04-27T10:04:00Z,
+INV-1004,requester,coding,2026-02-23 09:54,2026-02-23 10:04,
+INV-1064,bookkeeper,po_match,2026-04-27 12:28,2026-04-27 12:48,
+INV-1122,bookkeeper,payment_scheduled,2026-04-27T09:00:00,2026-04-27T09:10:00,had to chase for an answer
+INV-1079,requester,coding,2026-04-29 11:00,2026-04-29 11:10,in the quue
+INV-1135,budget_owner,budget_signoff,2026-05-11 13:46,2026-05-11 13:54,In the approval queue
+INV-1013,requester,received,2026-03-25T10:14:00+01:00,2026-03-25T10:14:00+01:00,
+INV-1079,budget_owner,budget_signoff,2026-04-29 12:32,2026-04-29 12:45,in the approval queue
+INV-1036,bookkeeper,po_match,2026-02-25 11:17,2026-02-25 11:28,missing info from the earlier step
+INV-1131,requester,coding,2026-03-25 14:15,2026-03-25 14:25,
+INV-1004,bookkeeper,payment_scheduled,2026-02-24T09:25:00Z,2026-02-24T09:31:00Z,had to chase for an answer
+INV-1013,budget_owner,budget_signoff,2026-03-26 12:23,2026-03-26 12:35,
+INV-1106,bookkeeper,po_match,2026-05-08 16:04,2026-05-08 16:32,waiting for someone to start
+INV-1142,requester,received,2026-04-22 09:44,2026-04-22 09:44,
+INV-1021,requester,received,2026-02-03 16:47,2026-02-03 16:47,
+INV-1013,bookkeeper,po_match,2026-03-25 13:12,2026-03-25 13:30,had to ask for the details again
+INV-1155,requester,received,2026-05-01T15:13:00Z,2026-05-01T15:13:00Z,
+INV-1045,budget_owner ,budget_signoff,2026-03-03 13:00,2026-03-03 13:07,
+INV-1146,bookkeeper,po_match,2026-04-29 10:39,2026-04-29 04:54,
+INV-1115,finance_lead ,finance_review,2026-02-27T09:23:00,2026-02-27T09:38:00,waiting on budget approval
+INV-1035,bookkeeper,po_match,2026-02-09 11:22,2026-02-09 11:44,needed details were not passed along
+INV-1124,finance_lead,finance_review,2026-02-11T14:32:00,2026-02-11T14:47:00,waiting on budget approval
+INV-1064,bookkeeper,payment_scheduled,2026-04-29 11:02,2026-04-29 11:12,nobody told us it was ready
+INV-1071,budget_owner,budget_signoff,2026-02-19T14:12:00,2026-02-19T14:22:00,
+INV-1071,requester,received,2026-02-14T10:19:00+01:00,2026-02-14T10:19:00+01:00,
+INV-1156,bookkeeper,payment_scheduled,2026-03-03T16:49:00+01:00,2026-03-03T16:54:00+01:00,waiting for someone to start
+INV-1058,requester,coding,2026-02-09 11:23,2026-02-09 11:40,waiting on approval
+INV-1118,finance_lead,finance_review,2026-02-19 14:40,2026-02-19 14:49,
+INV-1113,bookkeeper,payment_scheduled,2026-04-08T10:53:00Z,2026-04-08T11:10:00Z,
+INV-1008,requester,received,2026-05-03T08:56:00Z,2026-05-03T08:56:00Z,
+INV-1073,bookkeeper,po_match,2026-04-07 15:08,2026-04-07 15:31,needed details were not passed along
+INV-1040,bookkeeper,po_match,2026-04-07T11:32:00Z,2026-04-07T11:54:00Z,had to ask for the details again
+INV-1097,bookkeeper,payment_scheduled,2026-02-09 09:46,2026-02-09 09:54,sat in the shared inbox
+INV-1051,budget_owner,budget_signoff,2026-03-06 12:03,2026-03-06 12:14,
+INV-1142,bookkeeper,po_match,2026-04-22 11:07,2026-04-22 11:29,
+INV-1156,finance lead,finance_review,2026-03-03T09:21:00Z,2026-03-03T09:35:00Z,
+INV-1132,budget_owner,budget_signoff,2026-05-20T15:25:00,2026-05-20T15:33:00,
+INV-1106,requester,coding,2026-05-08 15:42,2026-05-08 15:54,no one was assigned yet
+INV-1087,budget_owner,budget_signoff,2026-05-12T16:18:00,2026-05-12T16:26:00,
+INV-1054,finance_lead,finance_review,2026-05-08T12:00:00Z,2026-05-08T12:14:00Z,
+INV-1030,finance_lead,finance_review,2026-04-21 14:44,2026-04-21 14:56,waiting on budget approval
+INV-1008,requester,coding,2026-05-04T10:03:00,2026-05-04T10:10:00,nobody picked it up
+INV-1106,bookkeeper,payment_scheduled,2026-05-12T12:38:00Z,2026-05-12T12:46:00Z,
+INV-1024,finance_lead,finance_review,2026-04-17 15:58,2026-04-17 16:04,
+INV-1040,requester,received,2026-04-03T07:32:00Z,2026-04-03T07:32:00Z,
+INV-1122,requester,received,2026-04-23T11:42:00+01:00,2026-04-23T11:42:00+01:00,
+INV-1035,bookkeeper,payment_scheduled,2026-02-11T13:27:00,2026-02-11T13:35:00,
+INV-1115,requester,received,2026-02-26 11:25,2026-02-26 11:25,
+INV-1064,finance_lead,finance_review,2026-04-28T12:01:00,2026-04-28T12:16:00,nobody has looked at it
+INV-1028,bookkeeper,po_match,2026-05-26 11:02,2026-05-26 11:06,
+INV-1015,budget_owner,budget_signoff,2026-05-05 12:12,2026-05-05 12:18,
+INV-1086,requester ,received,2026-04-23T15:02:00Z,2026-04-23T15:02:00Z,
+INV-1106,requester,coding,2026-05-08 15:42,2026-05-08 15:54,no one was assigned yet
+INV-1024,vendor,vendor_query,2026-04-14T22:47:00+01:00,2026-04-14T22:47:00+01:00,WAITING FOR CUSTOMER REPLY
+INV-1095,finance_lead,finance_review,2026-04-22T13:59:00+01:00,2026-04-22T14:17:00+01:00,needs sign off
+INV-1155,finance lead,finance_review,2026-05-05 16:26,2026-05-05 16:41,waiting on budget approval
+INV-1087,requester,coding,2026-05-11T10:08:00+01:00,2026-05-11T10:12:00+01:00,no one was assigned yet
+INV-1040,requester,coding,2026-04-07T10:13:00,2026-04-07T10:25:00,sat in the shared inbox
+INV-1030,requester,coding,2026-04-20T09:10:00,2026-04-20T09:22:00,
+INV-1058,bookkeeper,po_match,2026-02-09 13:16,2026-02-09 13:41,had to ask for the details again
+INV-1118,bookkeeper,payment_scheduled,2026-02-19T14:45:00Z,2026-02-19T14:50:00Z,
+INV-1073,budget_owner,budget_signoff,2026-04-08 09:36,2026-04-08 09:49,in the approval queue
+INV-1113,requester,received,2026-04-07T08:06:00Z,2026-04-07T08:06:00Z,
+INV-1009,budget_owner,budget_signoff,2026-03-02 09:09,2026-03-02 09:12,in the apprval queue
+INV-1048,budget_owner,budget_signoff,2026-03-13 12:34,2026-03-13 12:42,
+INV-1020,requester,received,2026-04-25T15:05:00+01:00,2026-04-25T15:05:00+01:00,
+INV-1108,requester,coding,2026-05-04 09:56,2026-05-04 10:04,no one was assigned yet
+INV-1115,bookkeeper,payment_scheduled,2026-02-27T10:49:00,2026-02-27 05:00,"no update, had to ask"
+INV-1149,budget_owner,budget_signoff,2026-04-20 15:57,2026-04-20 15:59,needs sign off
+INV-1008,bookkeeper,po_match,2026-05-04 11:53,2026-05-04 12:19,had to ask for the details again
+INV-1152,requester,received,2026-02-18T13:27:00+01:00,2026-02-18T13:27:00+01:00,
+INV-1124,finance_lead,finance_review,2026-02-11T09:51:00,2026-02-11T10:05:00,
+INV-1021,finance_lead,finance_review,2026-02-10 09:10,2026-02-10 09:19,
+INV-1073,bookkeeper,payment_scheduled,2026-04-08T13:46:00+01:00,2026-04-08T13:59:00+01:00,waiting on approval
+INV-1100,bookkeeper,po_match,2026-02-09 12:57,2026-02-09 13:12,no one was assigned yet
+INV-1036,BOOKKEEPER,payment_scheduled,2026-02-27T11:42:00+01:00,2026-02-27T11:53:00+01:00,waiting for someone to start
+INV-1015,bookkeeper,po_match,2026-05-04T10:41:00+01:00,2026-05-04T11:13:00+01:00,missing details
+INV-1054,requester,received,2026-05-07T13:48:00Z,2026-05-07T13:48:00Z,
+INV-1015,finance_lead,finance_review,2026-05-05T15:00:00Z,2026-05-05T15:02:00Z,
+INV-1013,finance_lead,finance_review,2026-03-26T12:29:00+01:00,2026-03-26T12:39:00+01:00,
+INV-1146,finance_lead,finance_review,2026-05-04T11:47:00,2026-05-04T11:55:00,waiting for managerapproval
+INV-1035,requester,coding,2026-02-09 09:41,2026-02-09 09:54,no one was assigned yet
+INV-1021,bookkeeper,payment_scheduled,2026-02-10T10:36:00+01:00,2026-02-10T10:50:00+01:00,
+INV-1086,requester,coding,2026-04-24 09:49,2026-04-24 09:58,nobody picked it up
+INV-1082,budget_owner,budget_signoff,2026-04-14 13:22,2026-04-14 13:31,waiting on budget appoval
+INV-1073,requester,received,2026-04-05 17:43,2026-04-05 17:43,
+INV-1028,requester,received,2026-05-24T11:27:00+01:00,2026-05-24T11:27:00+01:00,
+INV-1131,finance_lead,finance_review,2026-03-26 10:43,2026-03-26 10:57,
+INV-1155,bookkeeper,po_match,2026-05-04 13:41,2026-05-04 14:01,
+INV-1051,bookkeeper,po_match,2026-03-05T15:31:00+01:00,2026-03-05T15:49:00+01:00,no one was assigned yet
+INV-1009,finance_lead,finance_review,2026-03-02 11:46,2026-03-02 12:00,
+INV-1009,bookkeeper,po_match,2026-02-27 15:32,2026-02-27 16:07,
+INV-1061,requester,received,2026-02-04T09:02:00,2026-02-04T09:02:00,
+INV-1079,bookkeeper,po_match,2026-04-29 11:41,2026-04-29 11:43,sat in the shared inbox
+INV-1043,bookkeeper ,payment_scheduled,2026-03-16T11:21:00,2026-03-16T11:28:00,nobody picked it up
+INV-1013,bookkeeper,payment_scheduled,2026-03-30T10:12:00,2026-03-30T10:26:00,
+INV-1015,requester ,coding,2026-05-04 10:06,2026-05-04 10:14,
+INV-1097,vendor,vendor_query,2026-02-05T19:53:00+01:00,2026-02-05T19:53:00+01:00,
+INV-1122,requester,coding,2026-04-23 12:41,2026-04-23 12:52,
+INV-1087,bookkeeper,po_match,2026-05-11T10:56:00,2026-05-11T11:18:00,needed details were not passed along
+INV-1132,requester,received,2026-05-20 08:39,2026-05-20 08:39,
+INV-1030,budget owner,budget_signoff,2026-04-21T10:51:00,2026-04-21T11:01:00,
+INV-1051,bookkeeper,payment_scheduled,2026-03-09T11:38:00+01:00,2026-03-09T11:42:00+01:00,waiing for someone to start
+INV-1028,vendor,vendor_query,2026-05-27 07:40,2026-05-27 07:40,waiting for customer reply
+INV-1043,budget_owner,budget_signoff,2026-03-13T14:21:00Z,2026-03-13T14:30:00Z,
+INV-1108,bookkeeper,po_match,2026-05-04 10:31,2026-05-04 10:54,waiting for someone to start
+INV-1015,bookkeeper,payment_scheduled,2026-05-06 10:51,2026-05-06 11:03,
+INV-1051,finance_lead,finance_review,2026-03-09T10:42:00,2026-03-09T10:57:00,waiting on budget approval
+INV-1020,budget_owner,budget_signoff,2026-04-27T15:44:00Z,2026-04-27T15:52:00Z,
+INV-1135,vendor,vendor_query,2026-05-08 23:23,2026-05-08 23:23,awaiting vendor confirmation
+INV-1009,bookkeeper,payment_scheduled,2026-03-02 12:23,2026-03-02 12:32,no one was assigned yet
+INV-1132,requester,coding,2026-05-20T10:07:00+01:00,2026-05-20T10:20:00+01:00,sat in the shared inbox
+INV-1135,requester,received,2026-05-07T16:53:00Z,2026-05-07T16:53:00Z,
+INV-1048,requester,received,2026-03-11T10:15:00+01:00,2026-03-11T10:15:00+01:00,
+INV-1135,bookkeeper,po_match,2026-05-08 11:54,2026-05-08 12:05,had to ask for the details again
+INV-1021,bookkeeper,po_match,2026-02-05T11:04:00,2026-02-05T11:14:00,had to ask for the details again
+INV-1122,finance_lead,finance_review,2026-04-24T09:39:00Z,2026-04-24T09:41:00Z,
+INV-1113,budget_owner,budget_signoff,2026-04-07T14:18:00,2026-04-07T14:32:00,
+INV-1021,requester,coding,2026-02-04T09:21:00,2026-02-04T09:29:00,no one was assigned yet
+INV-1100,requester ,received,2026-02-07T10:45:00Z,2026-02-07T10:45:00Z,
+INV-1100,bookkeeper,payment_scheduled,,2026-02-10T11:49:00Z,no one was assigned yet
+INV-1103,finance_lead,finance_review,2026-03-16T09:09:00Z,2026-03-16T09:20:00Z,IN THE APPROVAL QUEUE
+INV-1087,bookkeeper,payment_scheduled,2026-05-13 11:21,2026-05-13 11:26,HAD TO CHASE FOR AN ANSWER
+INV-1149,bookkeeper,payment_scheduled,2026-04-21 09:57,2026-04-21 10:08,nobody told us it was ready
+INV-1013,vendor,vendor_query,2026-03-25 18:44,2026-03-25 18:44,waiting for customer reply
+INV-1122,bookkeeper,po_match,2026-04-23 13:31,2026-04-23 13:49,in the queue
+INV-1097,bookkeeper,po_match,2026-02-05T10:07:00,2026-02-05T10:16:00,
+INV-1152,requester,coding,2026-02-18 13:42,2026-02-18 13:52,waiting for someone to start
+INV-1126,bookkeeper,payment_scheduled,2026-02-11 09:02,2026-02-11 09:16,
+INV-1067,finance_lead,finance_review,2026-05-20T12:11:00,2026-05-20T12:26:00,
+INV-1152,bookkeeper,payment_scheduled,2026-02-20T12:48:00,2026-02-20T12:57:00,had to chase for an answer
+INV-1067,finance_lead,finance_review,2026-05-20 13:07,2026-05-20 13:11,
+INV-1020,bookkeeper,po_match,2026-04-27 11:29,2026-04-27 11:37,nobody picked it up
+INV-1155,requester,coding,2026-05-04 11:17,2026-05-04 11:24,
+INV-1146,requester,coding,2026-04-29T09:22:00+01:00,2026-04-29T09:34:00+01:00,in the queue
+INV-1048,bookkeeper,po_match,2026-03-11T12:20:00Z,2026-03-11T12:45:00Z,Nobody picked it up
+INV-1035,budget_owner,budget_signoff,2026-02-11T11:06:00+01:00,2026-02-11T11:16:00+01:00,
+INV-1082,bookkeeper,po_match,2026-04-13 15:09,2026-04-13 15:26,nobody picked it up
+INV-1082,requester,received,2026-04-11 08:32,2026-04-11 08:32,
+INV-1115,bookkeeper,po_match,2026-02-26T12:47:00,2026-02-26T13:00:00,Needed details were not passed along
+INV-1048,finance_lead,finance_review,2026-03-13T12:38:00+01:00,2026-03-13T12:58:00+01:00,
+INV-1051,requester,received,2026-03-04T15:30:00+01:00,2026-03-04T15:30:00+01:00,
+INV-1008,bookkeeper,payment_scheduled,2026-05-05T10:58:00,2026-05-05T11:08:00,in the queue
+INV-1086,budget_owner,budget_signoff,2026-04-24 12:45,2026-04-24 12:52,
+INV-1135,finance_lead,finance_review,2026-05-12 15:06,2026-05-12 15:19,waiting on budget approval
+INV-1024,requester,coding,2026-04-14 11:43,2026-04-14 11:53,no one was assigned yet
+INV-1146,bookkeeper,payment_scheduled,2026-05-04 12:11,2026-05-04 12:21,
+INV-1135,requester,received,2026-05-07T16:53:00Z,2026-05-07T16:53:00Z,
+INV-1079,bookkeeper,payment_scheduled,2026-04-30T11:08:00,2026-04-30T11:18:00,
+INV-1067,bookkeeper,payment_scheduled,2026-05-20T13:35:00,2026-05-20T13:50:00,NO ONE WAS ASSIGNED YET
+INV-1090,budget_owner,budget_signoff,2026-05-15 10:31,2026-05-15 10:38,
+INV-1073,requester,coding,2026-04-07T13:06:00+01:00,2026-04-07T13:24:00+01:00,nobody picked it up
+INV-1124,requester,received,2026-02-05 07:49,2026-02-05 07:49,
+INV-1124,budget_owner,budget_signoff,2026-02-10T15:29:00+01:00,2026-02-10T15:40:00+01:00,
+INV-1086,budget_owner,budget_signoff,2026-04-24 12:45,2026-04-24 12:52,
+INV-1009,requester,coding,2026-02-27T15:03:00,2026-02-27T15:09:00,waiting for someone to start
+INV-1156,requester,coding,2026-03-02T09:18:00,2026-03-02T09:26:00,
+INV-1138,requester,received,2026-04-08T10:27:00+01:00,2026-04-08T10:27:00+01:00,
+INV-1040,finance_lead,finance_review,2026-04-07 13:58,2026-04-07 14:01,
+INV-1028,budget_owner,budget_signoff,2026-05-27T14:47:00,2026-05-27 08:54,
+INV-1126,bookkeeper,po_match,2026-02-10 11:20,2026-02-10 11:36,missing details
+INV-1124,requester,coding,2026-02-05 09:41,2026-02-05 09:58,
+INV-1076,requester,received,2026-02-08T16:18:00Z,2026-02-08T16:18:00Z,
+INV-1045,REQUESTER,coding,2026-03-02 09:19,2026-03-02 09:27,in the quue
+INV-1082,bookkeeper,payment_scheduled,2026-04-16T15:22:00,2026-04-16T15:33:00,
+INV-1138,bookkeeper,payment_scheduled,2026-04-09T14:00:00Z,2026-04-09T14:10:00Z,
+INV-1064,requester,received,2026-04-26T15:17:00,2026-04-26T15:17:00,
+INV-1048,bookkeeper,payment_scheduled,2026-03-13 13:52,2026-03-13 14:00,
+INV-1048,budget_owner,budget_signoff,2026-03-13 12:34,2026-03-13 12:42,
+INV-1061,finance_lead,finance_review,2026-02-09T09:36:00Z,,waiting on budget approval
+INV-1067,bookkeeper,payment_scheduled,2026-05-20T12:59:00+01:00,2026-05-20T13:16:00+01:00,IN THE QUEUE
+INV-1106,requester,received,2026-05-08T10:28:00+01:00,2026-05-08T10:28:00+01:00,
+INV-1021,budget_owner,budget_signoff,2026-02-09T09:16:00,2026-02-09T09:19:00,out of office
+INV-1024,budget_owner,budget_signoff,2026-04-17 14:26,2026-04-17 14:31,out of office
+INV-1051,bookkeeper,po_match,2026-03-06 12:46,2026-03-06 13:17,
+INV-1004,requester,received,2026-02-22 13:02,2026-02-22 13:02,
+INV-1036,requester,coding,2026-02-25 09:23,2026-02-25 09:31,nobody picked it up
+INV-1097,requester,received,2026-02-05 07:41,2026-02-05 07:41,
+INV-1124,bookkeeper,po_match,2026-02-05T12:58:00Z,2026-02-05T13:20:00Z,
+INV-1045,requester,received,2026-03-01 14:30,2026-03-01 14:30,
+INV-1058,finance_lead,finance_review,2026-02-10T09:19:00,2026-02-10T09:44:00,awaiting approval
+INV-1071,bookkeeper,po_match,2026-02-17 10:22,2026-02-17 10:45,waiting o approval
+INV-1097,REQUESTER,coding,2026-02-05T08:49:00Z,2026-02-05T08:56:00Z,noody picked it up
+INV-1113,requester,coding,2026-04-07 09:44,2026-04-07 09:51,sat in the shared inbox
+INV-1100,requester,coding,2026-02-09 10:56,2026-02-09 11:03,no one was assigned yet
+INV-1118,requester,coding,2026-02-18 09:23,2026-02-18 09:34,nobody picked it up
+INV-1113,bookkeeper,po_match,2026-04-07T10:16:00Z,2026-04-07T10:29:00Z,
+INV-1035,finance_lead,finance_review,2026-02-11 12:42,2026-02-11 13:01,waiting on budget approval
+INV-1040,bookkeeper ,payment_scheduled,2026-04-07T15:05:00,2026-04-07T15:20:00,
+INV-1054,bookkeeper,po_match,2026-05-07T16:05:00+01:00,2026-05-07T16:22:00+01:00,no one was assigned yet
+INV-1035,requester,received,2026-02-08T07:35:00+01:00,2026-02-08T07:35:00+01:00,
+INV-1086,bookkeeper,po_match,2026-04-24 10:14,2026-04-24 10:34,
+INV-1043,bookkeeper ,po_match,2026-03-11T15:57:00+01:00,2026-03-11T16:22:00+01:00,
+INV-1108,budget_owner,budget_signoff,2026-05-04T12:25:00,2026-05-04T12:30:00,waiting for manager approval
+INV-1030,bookkeeper,payment_scheduled,2026-04-21T16:05:00+01:00,2026-04-21T16:15:00+01:00,sat in the shared inbox
+INV-1149,bookkeeper,po_match,2026-04-20T13:21:00,2026-04-20T13:49:00,missing details
+INV-1024,bookkeeper,po_match,2026-04-14 13:37,2026-04-14 13:50,
+INV-1142,finance_lead ,finance_review,2026-04-23T09:15:00,2026-04-23T09:21:00,
+INV-1118,bookkeeper,po_match,2026-02-18T10:32:00Z,2026-02-18T11:05:00Z,
+INV-1028,bookkeeper,payment_scheduled,2026-05-29 11:53,2026-05-29 11:57,No update was sent
+INV-1124,bookkeeper,payment_scheduled,2026-02-12 15:38,2026-02-12 15:46,no update was sent
+INV-1067,requester,coding,2026-05-19T09:03:00,2026-05-19T09:07:00,
+INV-1131,bookkeeper,po_match,2026-03-25T14:35:00,2026-03-25T14:55:00,waiting for someone to start
+INV-1155,bookkeeper,payment_scheduled,2026-05-07 12:39,2026-05-07 12:48,waiting on approal

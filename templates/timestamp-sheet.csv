@@ -1,0 +1,4 @@
+job_id,role,step,started,finished,wait_reason
+EXAMPLE-1,intake,received,2026-03-02 09:00,2026-03-02 09:00,
+EXAMPLE-1,sales,qualify,2026-03-02 10:15,2026-03-02 10:40,nobody picked it up
+EXAMPLE-1,manager,approve,2026-03-03 14:05,2026-03-03 14:15,waiting for manager approval
